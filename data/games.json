@@ -1,306 +1,9 @@
 {
-  "generatedAt": "2026-12-03T12:16:05.874Z",
+  "generatedAt": "2026-12-04T18:40:55.025Z",
   "leagues": [
     {
       "league": "NBA",
       "games": [
-        {
-          "id": "8710b631f69438db26a552b01d05929e",
-          "league": "NBA",
-          "commence": "2026-12-04T00:40:00Z",
-          "home": "Miami Heat",
-          "away": "Washington Wizards",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Miami Heat",
-                "point": null,
-                "price": 1.24,
-                "book": "Matchbook"
-              },
-              {
-                "name": "Washington Wizards",
-                "point": null,
-                "price": 4.9,
-                "book": "Matchbook"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Miami Heat",
-                "point": -10.5,
-                "price": 1.95,
-                "book": "FanDuel"
-              },
-              {
-                "name": "Washington Wizards",
-                "point": 10.5,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 230.5,
-                "price": 1.94,
-                "book": "FanDuel"
-              },
-              {
-                "name": "Under",
-                "point": 230.5,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Over",
-                "point": 231.5,
-                "price": 1.95,
-                "book": "1xBet"
-              },
-              {
-                "name": "Under",
-                "point": 231.5,
-                "price": 1.92,
-                "book": "1xBet"
-              },
-              {
-                "name": "Over",
-                "point": 229.5,
-                "price": 1.88,
-                "book": "Virgin Bet"
-              },
-              {
-                "name": "Under",
-                "point": 229.5,
-                "price": 1.93,
-                "book": "Virgin Bet"
-              },
-              {
-                "name": "Over",
-                "point": 230,
-                "price": 1.9,
-                "book": "Coolbet"
-              },
-              {
-                "name": "Under",
-                "point": 230,
-                "price": 1.95,
-                "book": "Coolbet"
-              }
-            ]
-          }
-        },
-        {
-          "id": "3501807d08043d51846c1b0560635af4",
-          "league": "NBA",
-          "commence": "2026-12-04T01:10:00Z",
-          "home": "Chicago Bulls",
-          "away": "Cleveland Cavaliers",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Chicago Bulls",
-                "point": null,
-                "price": 2.48,
-                "book": "Matchbook"
-              },
-              {
-                "name": "Cleveland Cavaliers",
-                "point": null,
-                "price": 1.66,
-                "book": "Betfair"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Chicago Bulls",
-                "point": 4.5,
-                "price": 1.85,
-                "book": "FanDuel"
-              },
-              {
-                "name": "Cleveland Cavaliers",
-                "point": -4.5,
-                "price": 1.96,
-                "book": "FanDuel"
-              },
-              {
-                "name": "Chicago Bulls",
-                "point": 3.5,
-                "price": 1.98,
-                "book": "Matchbook"
-              },
-              {
-                "name": "Cleveland Cavaliers",
-                "point": -3.5,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 237.5,
-                "price": 1.97,
-                "book": "Matchbook"
-              },
-              {
-                "name": "Under",
-                "point": 237.5,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Over",
-                "point": 236.5,
-                "price": 1.83,
-                "book": "Tipico"
-              },
-              {
-                "name": "Under",
-                "point": 236.5,
-                "price": 1.95,
-                "book": "888sport"
-              },
-              {
-                "name": "Over",
-                "point": 238.5,
-                "price": 1.93,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Under",
-                "point": 238.5,
-                "price": 1.88,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Over",
-                "point": 237,
-                "price": 1.91,
-                "book": "Bovada"
-              },
-              {
-                "name": "Under",
-                "point": 237,
-                "price": 1.91,
-                "book": "Bovada"
-              },
-              {
-                "name": "Over",
-                "point": 238,
-                "price": 2.02,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Under",
-                "point": 238,
-                "price": 1.86,
-                "book": "Pinnacle"
-              }
-            ]
-          }
-        },
-        {
-          "id": "c2d0bca6e7481862bbe33b6af92850ed",
-          "league": "NBA",
-          "commence": "2026-12-04T03:10:00Z",
-          "home": "Portland Trail Blazers",
-          "away": "Utah Jazz",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Portland Trail Blazers",
-                "point": null,
-                "price": 1.27,
-                "book": "FanDuel"
-              },
-              {
-                "name": "Utah Jazz",
-                "point": null,
-                "price": 4.5,
-                "book": "Matchbook"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Portland Trail Blazers",
-                "point": -10.5,
-                "price": 1.98,
-                "book": "1xBet"
-              },
-              {
-                "name": "Utah Jazz",
-                "point": 10.5,
-                "price": 1.93,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Portland Trail Blazers",
-                "point": -10,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Utah Jazz",
-                "point": 10,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 224.5,
-                "price": 1.95,
-                "book": "Everygame"
-              },
-              {
-                "name": "Under",
-                "point": 224.5,
-                "price": 1.93,
-                "book": "1xBet"
-              },
-              {
-                "name": "Over",
-                "point": 225,
-                "price": 1.93,
-                "book": "Coolbet"
-              },
-              {
-                "name": "Under",
-                "point": 225,
-                "price": 1.91,
-                "book": "Coolbet"
-              },
-              {
-                "name": "Over",
-                "point": 225.5,
-                "price": 1.97,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Under",
-                "point": 225.5,
-                "price": 1.9,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Over",
-                "point": 224,
-                "price": 1.88,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Under",
-                "point": 224,
-                "price": 1.98,
-                "book": "LowVig.ag"
-              }
-            ]
-          }
-        },
         {
           "id": "9a5909940102f54ed4492ad19236373b",
           "league": "NBA",
@@ -312,81 +15,93 @@
               {
                 "name": "Atlanta Hawks",
                 "point": null,
-                "price": 2.12,
+                "price": 2.02,
                 "book": "Betfair"
               },
               {
                 "name": "Philadelphia 76ers",
                 "point": null,
-                "price": 1.83,
-                "book": "FanDuel"
+                "price": 1.94,
+                "book": "Smarkets"
               }
             ],
             "spreads": [
               {
                 "name": "Atlanta Hawks",
                 "point": 1.5,
-                "price": 1.96,
-                "book": "GTbets"
+                "price": 1.91,
+                "book": "BetAnything"
               },
               {
                 "name": "Philadelphia 76ers",
                 "point": -1.5,
-                "price": 1.93,
-                "book": "1xBet"
+                "price": 2,
+                "book": "888sport"
               },
               {
                 "name": "Atlanta Hawks",
-                "point": 2,
+                "point": 0.5,
+                "price": 1.91,
+                "book": "Unibet (NL)"
+              },
+              {
+                "name": "Philadelphia 76ers",
+                "point": -0.5,
+                "price": 1.89,
+                "book": "Unibet (NL)"
+              },
+              {
+                "name": "Atlanta Hawks",
+                "point": 1,
                 "price": 1.94,
                 "book": "LowVig.ag"
               },
               {
                 "name": "Philadelphia 76ers",
-                "point": -2,
-                "price": 1.94,
-                "book": "LowVig.ag"
+                "point": -1,
+                "price": 1.96,
+                "book": "Pinnacle"
               },
               {
                 "name": "Atlanta Hawks",
-                "point": 2.5,
-                "price": 1.87,
-                "book": "Tipico"
+                "point": -8.5,
+                "price": 3.8,
+                "book": "Ladbrokes"
               },
               {
                 "name": "Philadelphia 76ers",
-                "point": -2.5,
-                "price": 1.83,
-                "book": "Tipico"
+                "point": 8.5,
+                "price": 1.25,
+                "book": "Ladbrokes"
               }
             ],
             "totals": [
               {
                 "name": "Over",
                 "point": 226.5,
-                "price": 1.88,
-                "book": "GTbets"
+                "price": 1.91,
+                "book": "LiveScore Bet"
               },
               {
                 "name": "Under",
                 "point": 226.5,
-                "price": 1.96,
-                "book": "GTbets"
-              },
-              {
-                "name": "Over",
-                "point": 227.5,
-                "price": 1.95,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Under",
-                "point": 227.5,
-                "price": 1.93,
+                "price": 1.98,
                 "book": "1xBet"
               },
               {
                 "name": "Over",
+                "point": 227.5,
+                "price": 1.97,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Under",
+                "point": 227.5,
+                "price": 1.91,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Over",
                 "point": 227,
                 "price": 1.93,
                 "book": "LowVig.ag"
@@ -396,6 +111,18 @@
                 "point": 227,
                 "price": 1.93,
                 "book": "LowVig.ag"
+              },
+              {
+                "name": "Over",
+                "point": 218.5,
+                "price": 1.44,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Under",
+                "point": 218.5,
+                "price": 2.75,
+                "book": "Ladbrokes"
               }
             ]
           }
@@ -412,77 +139,125 @@
                 "name": "Dallas Mavericks",
                 "point": null,
                 "price": 3.8,
-                "book": "FanDuel"
+                "book": "Smarkets"
               },
               {
                 "name": "San Antonio Spurs",
                 "point": null,
-                "price": 1.32,
-                "book": "DraftKings"
+                "price": 1.35,
+                "book": "Betfair"
               }
             ],
             "spreads": [
               {
                 "name": "Dallas Mavericks",
-                "point": 9.5,
-                "price": 1.91,
-                "book": "888sport"
-              },
-              {
-                "name": "San Antonio Spurs",
-                "point": -9.5,
-                "price": 1.99,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Dallas Mavericks",
                 "point": 8.5,
-                "price": 1.99,
-                "book": "1xBet"
+                "price": 2.02,
+                "book": "Pinnacle"
               },
               {
                 "name": "San Antonio Spurs",
                 "point": -8.5,
-                "price": 1.92,
+                "price": 1.94,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Dallas Mavericks",
+                "point": 9.5,
+                "price": 1.88,
                 "book": "Unibet (SE)"
+              },
+              {
+                "name": "San Antonio Spurs",
+                "point": -9.5,
+                "price": 1.91,
+                "book": "Unibet (SE)"
+              },
+              {
+                "name": "Dallas Mavericks",
+                "point": 16.5,
+                "price": 1.28,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "San Antonio Spurs",
+                "point": -16.5,
+                "price": 3.5,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Dallas Mavericks",
+                "point": 9,
+                "price": 1.91,
+                "book": "Bovada"
+              },
+              {
+                "name": "San Antonio Spurs",
+                "point": -9,
+                "price": 1.91,
+                "book": "Bovada"
+              },
+              {
+                "name": "Dallas Mavericks",
+                "point": 8,
+                "price": 1.95,
+                "book": "BetUS"
+              },
+              {
+                "name": "San Antonio Spurs",
+                "point": -8,
+                "price": 1.87,
+                "book": "BetUS"
               }
             ],
             "totals": [
               {
                 "name": "Over",
-                "point": 221.5,
-                "price": 1.88,
-                "book": "DraftKings"
+                "point": 223.5,
+                "price": 1.89,
+                "book": "1xBet"
               },
               {
                 "name": "Under",
-                "point": 221.5,
-                "price": 1.96,
+                "point": 223.5,
+                "price": 1.98,
+                "book": "1xBet"
+              },
+              {
+                "name": "Over",
+                "point": 224.5,
+                "price": 1.95,
+                "book": "BetMGM"
+              },
+              {
+                "name": "Under",
+                "point": 224.5,
+                "price": 1.92,
                 "book": "GTbets"
               },
               {
                 "name": "Over",
-                "point": 222.5,
+                "point": 214.5,
+                "price": 1.4,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Under",
+                "point": 214.5,
+                "price": 3,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Over",
+                "point": 224,
                 "price": 1.98,
                 "book": "LowVig.ag"
               },
               {
                 "name": "Under",
-                "point": 222.5,
-                "price": 1.93,
-                "book": "1xBet"
-              },
-              {
-                "name": "Over",
-                "point": 223.5,
-                "price": 1.9,
-                "book": "Tipico"
-              },
-              {
-                "name": "Under",
-                "point": 223.5,
-                "price": 1.8,
-                "book": "Tipico"
+                "point": 224,
+                "price": 1.99,
+                "book": "Pinnacle"
               }
             ]
           }
@@ -499,13 +274,13 @@
                 "name": "Boston Celtics",
                 "point": null,
                 "price": 1.72,
-                "book": "Unibet (NL)"
+                "book": "Smarkets"
               },
               {
                 "name": "Detroit Pistons",
                 "point": null,
-                "price": 2.35,
-                "book": "Bovada"
+                "price": 2.3,
+                "book": "GTbets"
               }
             ],
             "spreads": [
@@ -513,63 +288,75 @@
                 "name": "Boston Celtics",
                 "point": -2.5,
                 "price": 1.93,
-                "book": "FanDuel"
+                "book": "1xBet"
               },
               {
                 "name": "Detroit Pistons",
                 "point": 2.5,
-                "price": 2,
-                "book": "Bovada"
+                "price": 1.96,
+                "book": "LowVig.ag"
               },
               {
                 "name": "Boston Celtics",
-                "point": -3,
-                "price": 1.94,
-                "book": "LowVig.ag"
+                "point": -3.5,
+                "price": 1.93,
+                "book": "Unibet (NL)"
               },
               {
                 "name": "Detroit Pistons",
-                "point": 3,
-                "price": 1.94,
-                "book": "LowVig.ag"
+                "point": 3.5,
+                "price": 1.82,
+                "book": "Unibet (NL)"
+              },
+              {
+                "name": "Boston Celtics",
+                "point": 2.5,
+                "price": 1.5,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Detroit Pistons",
+                "point": -2.5,
+                "price": 2.5,
+                "book": "Ladbrokes"
               }
             ],
             "totals": [
               {
                 "name": "Over",
                 "point": 207.5,
-                "price": 1.91,
-                "book": "FanDuel"
+                "price": 1.93,
+                "book": "1xBet"
               },
               {
                 "name": "Under",
                 "point": 207.5,
-                "price": 1.96,
-                "book": "GTbets"
-              },
-              {
-                "name": "Over",
-                "point": 208.5,
-                "price": 1.97,
-                "book": "1xBet"
-              },
-              {
-                "name": "Under",
-                "point": 208.5,
-                "price": 1.89,
+                "price": 1.93,
                 "book": "1xBet"
               },
               {
                 "name": "Over",
-                "point": 208,
-                "price": 1.93,
-                "book": "LowVig.ag"
+                "point": 208.5,
+                "price": 1.9,
+                "book": "LiveScore Bet"
               },
               {
                 "name": "Under",
-                "point": 208,
-                "price": 1.93,
-                "book": "LowVig.ag"
+                "point": 208.5,
+                "price": 1.85,
+                "book": "Unibet (NL)"
+              },
+              {
+                "name": "Over",
+                "point": 211.5,
+                "price": 2.25,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Under",
+                "point": 211.5,
+                "price": 1.61,
+                "book": "Ladbrokes"
               }
             ]
           }
@@ -591,8 +378,8 @@
               {
                 "name": "Portland Trail Blazers",
                 "point": null,
-                "price": 1.55,
-                "book": "1xBet"
+                "price": 1.56,
+                "book": "Betfair"
               }
             ],
             "spreads": [
@@ -617,8 +404,32 @@
               {
                 "name": "Portland Trail Blazers",
                 "point": -5.5,
-                "price": 1.98,
-                "book": "BetMGM"
+                "price": 1.92,
+                "book": "Unibet (SE)"
+              },
+              {
+                "name": "Memphis Grizzlies",
+                "point": -0.5,
+                "price": 2.6,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Portland Trail Blazers",
+                "point": 0.5,
+                "price": 1.48,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Memphis Grizzlies",
+                "point": 5,
+                "price": 1.91,
+                "book": "MyBookie.ag"
+              },
+              {
+                "name": "Portland Trail Blazers",
+                "point": -5,
+                "price": 1.91,
+                "book": "MyBookie.ag"
               }
             ],
             "totals": [
@@ -626,25 +437,37 @@
                 "name": "Over",
                 "point": 224.5,
                 "price": 1.93,
-                "book": "LowVig.ag"
+                "book": "BetMGM"
               },
               {
                 "name": "Under",
                 "point": 224.5,
                 "price": 1.95,
-                "book": "FanDuel"
+                "book": "1xBet"
               },
               {
                 "name": "Over",
                 "point": 225.5,
-                "price": 1.91,
+                "price": 1.92,
                 "book": "LiveScore Bet"
               },
               {
                 "name": "Under",
                 "point": 225.5,
-                "price": 1.86,
-                "book": "Nordic Bet"
+                "price": 1.89,
+                "book": "LiveScore Bet"
+              },
+              {
+                "name": "Over",
+                "point": 219.5,
+                "price": 1.6,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Under",
+                "point": 219.5,
+                "price": 2.3,
+                "book": "Ladbrokes"
               }
             ]
           }
@@ -659,1041 +482,6 @@
       "league": "EuroLeague",
       "games": [
         {
-          "id": "120fc94554e50c8a69e40fc70338d29d",
-          "league": "Basketball Euroleague",
-          "commence": "2026-12-03T17:30:00Z",
-          "home": "Anadolu Efes",
-          "away": "Valencia Basket",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Anadolu Efes",
-                "point": null,
-                "price": 2.25,
-                "book": "Winamax (DE)"
-              },
-              {
-                "name": "Valencia Basket",
-                "point": null,
-                "price": 2,
-                "book": "Ladbrokes"
-              },
-              {
-                "name": "Draw",
-                "point": null,
-                "price": 10,
-                "book": "Ladbrokes"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Anadolu Efes",
-                "point": 1.5,
-                "price": 1.99,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Valencia Basket",
-                "point": -1.5,
-                "price": 1.93,
-                "book": "BetOnline.ag"
-              },
-              {
-                "name": "Anadolu Efes",
-                "point": 2,
-                "price": 1.91,
-                "book": "Bovada"
-              },
-              {
-                "name": "Valencia Basket",
-                "point": -2,
-                "price": 1.91,
-                "book": "Bovada"
-              },
-              {
-                "name": "Anadolu Efes",
-                "point": -5.5,
-                "price": 2.7,
-                "book": "Coral"
-              },
-              {
-                "name": "Valencia Basket",
-                "point": 5.5,
-                "price": 1.4,
-                "book": "Coral"
-              },
-              {
-                "name": "Anadolu Efes",
-                "point": -1.5,
-                "price": 2.05,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Valencia Basket",
-                "point": 1.5,
-                "price": 1.77,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Anadolu Efes",
-                "point": 1,
-                "price": 1.88,
-                "book": "MyBookie.ag"
-              },
-              {
-                "name": "Valencia Basket",
-                "point": -1,
-                "price": 1.83,
-                "book": "MyBookie.ag"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 180.5,
-                "price": 1.91,
-                "book": "Unibet (NL)"
-              },
-              {
-                "name": "Under",
-                "point": 180.5,
-                "price": 1.89,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Over",
-                "point": 179.5,
-                "price": 1.94,
-                "book": "Matchbook"
-              },
-              {
-                "name": "Under",
-                "point": 179.5,
-                "price": 1.98,
-                "book": "BetOnline.ag"
-              },
-              {
-                "name": "Over",
-                "point": 180,
-                "price": 1.88,
-                "book": "GTbets"
-              },
-              {
-                "name": "Under",
-                "point": 180,
-                "price": 1.89,
-                "book": "BetUS"
-              },
-              {
-                "name": "Over",
-                "point": 177.5,
-                "price": 1.7,
-                "book": "Coral"
-              },
-              {
-                "name": "Under",
-                "point": 177.5,
-                "price": 2,
-                "book": "Coral"
-              }
-            ]
-          }
-        },
-        {
-          "id": "00b8c7596dd7b18c072df1738fde833d",
-          "league": "Basketball Euroleague",
-          "commence": "2026-12-03T17:45:00Z",
-          "home": "Fenerbahce SK",
-          "away": "KK Crvena zvezda",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Fenerbahce SK",
-                "point": null,
-                "price": 1.37,
-                "book": "Winamax (DE)"
-              },
-              {
-                "name": "KK Crvena zvezda",
-                "point": null,
-                "price": 3.75,
-                "book": "Betfair"
-              },
-              {
-                "name": "Draw",
-                "point": null,
-                "price": 15,
-                "book": "Ladbrokes"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Fenerbahce SK",
-                "point": -6.5,
-                "price": 1.85,
-                "book": "DraftKings"
-              },
-              {
-                "name": "KK Crvena zvezda",
-                "point": 6.5,
-                "price": 1.98,
-                "book": "DraftKings"
-              },
-              {
-                "name": "Fenerbahce SK",
-                "point": -7.5,
-                "price": 2.02,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "KK Crvena zvezda",
-                "point": 7.5,
-                "price": 1.91,
-                "book": "Casumo"
-              },
-              {
-                "name": "Fenerbahce SK",
-                "point": -7,
-                "price": 1.92,
-                "book": "BetOnline.ag"
-              },
-              {
-                "name": "KK Crvena zvezda",
-                "point": 7,
-                "price": 1.96,
-                "book": "Matchbook"
-              },
-              {
-                "name": "Fenerbahce SK",
-                "point": -11.5,
-                "price": 2.5,
-                "book": "Coral"
-              },
-              {
-                "name": "KK Crvena zvezda",
-                "point": 11.5,
-                "price": 1.44,
-                "book": "Coral"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 162.5,
-                "price": 1.9,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Under",
-                "point": 162.5,
-                "price": 1.95,
-                "book": "Coolbet"
-              },
-              {
-                "name": "Over",
-                "point": 162,
-                "price": 1.87,
-                "book": "GTbets"
-              },
-              {
-                "name": "Under",
-                "point": 162,
-                "price": 1.89,
-                "book": "GTbets"
-              },
-              {
-                "name": "Over",
-                "point": 159.5,
-                "price": 1.57,
-                "book": "Coral"
-              },
-              {
-                "name": "Under",
-                "point": 159.5,
-                "price": 2.2,
-                "book": "Coral"
-              },
-              {
-                "name": "Over",
-                "point": 163.5,
-                "price": 1.93,
-                "book": "Unibet (NL)"
-              },
-              {
-                "name": "Under",
-                "point": 163.5,
-                "price": 1.91,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Over",
-                "point": 163,
-                "price": 1.83,
-                "book": "BetUS"
-              },
-              {
-                "name": "Under",
-                "point": 163,
-                "price": 1.85,
-                "book": "BetUS"
-              }
-            ]
-          }
-        },
-        {
-          "id": "cf4c707a81b0eb33eadb7432a6dea13c",
-          "league": "Basketball Euroleague",
-          "commence": "2026-12-03T18:45:00Z",
-          "home": "Hapoel Tel Aviv",
-          "away": "Pallacanestro Olimpia Milano",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Hapoel Tel Aviv",
-                "point": null,
-                "price": 1.46,
-                "book": "Betfair"
-              },
-              {
-                "name": "Pallacanestro Olimpia Milano",
-                "point": null,
-                "price": 3.26,
-                "book": "1xBet"
-              },
-              {
-                "name": "Draw",
-                "point": null,
-                "price": 13,
-                "book": "Ladbrokes"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Hapoel Tel Aviv",
-                "point": -5.5,
-                "price": 1.95,
-                "book": "DraftKings"
-              },
-              {
-                "name": "Pallacanestro Olimpia Milano",
-                "point": 5.5,
-                "price": 1.94,
-                "book": "Unibet (NL)"
-              },
-              {
-                "name": "Hapoel Tel Aviv",
-                "point": -6.5,
-                "price": 1.87,
-                "book": "1xBet"
-              },
-              {
-                "name": "Pallacanestro Olimpia Milano",
-                "point": 6.5,
-                "price": 1.87,
-                "book": "1xBet"
-              },
-              {
-                "name": "Hapoel Tel Aviv",
-                "point": -6,
-                "price": 1.88,
-                "book": "GTbets"
-              },
-              {
-                "name": "Pallacanestro Olimpia Milano",
-                "point": 6,
-                "price": 1.88,
-                "book": "GTbets"
-              },
-              {
-                "name": "Hapoel Tel Aviv",
-                "point": -13.5,
-                "price": 3.3,
-                "book": "Coral"
-              },
-              {
-                "name": "Pallacanestro Olimpia Milano",
-                "point": 13.5,
-                "price": 1.28,
-                "book": "Coral"
-              },
-              {
-                "name": "Hapoel Tel Aviv",
-                "point": -5,
-                "price": 1.87,
-                "book": "Matchbook"
-              },
-              {
-                "name": "Pallacanestro Olimpia Milano",
-                "point": 5,
-                "price": 2,
-                "book": "Matchbook"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 172.5,
-                "price": 1.93,
-                "book": "FanDuel"
-              },
-              {
-                "name": "Under",
-                "point": 172.5,
-                "price": 1.91,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Over",
-                "point": 173.5,
-                "price": 1.87,
-                "book": "1xBet"
-              },
-              {
-                "name": "Under",
-                "point": 173.5,
-                "price": 1.87,
-                "book": "1xBet"
-              },
-              {
-                "name": "Over",
-                "point": 171.5,
-                "price": 1.93,
-                "book": "Matchbook"
-              },
-              {
-                "name": "Under",
-                "point": 171.5,
-                "price": 1.95,
-                "book": "DraftKings"
-              },
-              {
-                "name": "Over",
-                "point": 172,
-                "price": 1.94,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Under",
-                "point": 172,
-                "price": 1.91,
-                "book": "BetOnline.ag"
-              }
-            ]
-          }
-        },
-        {
-          "id": "d896b28c29cd81f60519041d67cd1361",
-          "league": "Basketball Euroleague",
-          "commence": "2026-12-03T19:00:00Z",
-          "home": "FC Bayern München",
-          "away": "Paris Basketball",
-          "markets": {
-            "h2h": [
-              {
-                "name": "FC Bayern München",
-                "point": null,
-                "price": 2.1,
-                "book": "Betfair"
-              },
-              {
-                "name": "Paris Basketball",
-                "point": null,
-                "price": 1.97,
-                "book": "1xBet"
-              },
-              {
-                "name": "Draw",
-                "point": null,
-                "price": 11,
-                "book": "Ladbrokes"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "FC Bayern München",
-                "point": 1.5,
-                "price": 1.91,
-                "book": "DraftKings"
-              },
-              {
-                "name": "Paris Basketball",
-                "point": -1.5,
-                "price": 2,
-                "book": "Coolbet"
-              },
-              {
-                "name": "FC Bayern München",
-                "point": -2.5,
-                "price": 2.05,
-                "book": "1xBet"
-              },
-              {
-                "name": "Paris Basketball",
-                "point": 2.5,
-                "price": 1.72,
-                "book": "1xBet"
-              },
-              {
-                "name": "FC Bayern München",
-                "point": -1,
-                "price": 1.93,
-                "book": "GTbets"
-              },
-              {
-                "name": "Paris Basketball",
-                "point": 1,
-                "price": 1.83,
-                "book": "GTbets"
-              },
-              {
-                "name": "FC Bayern München",
-                "point": -6.5,
-                "price": 2.8,
-                "book": "Coral"
-              },
-              {
-                "name": "Paris Basketball",
-                "point": 6.5,
-                "price": 1.36,
-                "book": "Coral"
-              },
-              {
-                "name": "FC Bayern München",
-                "point": 0.5,
-                "price": 1.94,
-                "book": "Unibet (NL)"
-              },
-              {
-                "name": "Paris Basketball",
-                "point": -0.5,
-                "price": 1.85,
-                "book": "Unibet (NL)"
-              },
-              {
-                "name": "FC Bayern München",
-                "point": -0.5,
-                "price": 1.94,
-                "book": "BetRivers"
-              },
-              {
-                "name": "Paris Basketball",
-                "point": 0.5,
-                "price": 1.85,
-                "book": "BetRivers"
-              },
-              {
-                "name": "FC Bayern München",
-                "point": 1,
-                "price": 1.98,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Paris Basketball",
-                "point": -1,
-                "price": 1.91,
-                "book": "BetOnline.ag"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 186.5,
-                "price": 1.94,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Under",
-                "point": 186.5,
-                "price": 1.96,
-                "book": "Matchbook"
-              },
-              {
-                "name": "Over",
-                "point": 185.5,
-                "price": 1.92,
-                "book": "Unibet (NL)"
-              },
-              {
-                "name": "Under",
-                "point": 185.5,
-                "price": 1.91,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Over",
-                "point": 186,
-                "price": 1.88,
-                "book": "GTbets"
-              },
-              {
-                "name": "Under",
-                "point": 186,
-                "price": 1.88,
-                "book": "GTbets"
-              },
-              {
-                "name": "Over",
-                "point": 190.5,
-                "price": 2.3,
-                "book": "Coral"
-              },
-              {
-                "name": "Under",
-                "point": 190.5,
-                "price": 1.53,
-                "book": "Coral"
-              }
-            ]
-          }
-        },
-        {
-          "id": "9fdd609365f95acc1e8ef70d8826f910",
-          "league": "Basketball Euroleague",
-          "commence": "2026-12-03T19:45:00Z",
-          "home": "Real Madrid",
-          "away": "FC Barcelona Bàsquet",
-          "markets": {
-            "h2h": [
-              {
-                "name": "FC Barcelona Bàsquet",
-                "point": null,
-                "price": 4.6,
-                "book": "Betfair"
-              },
-              {
-                "name": "Real Madrid",
-                "point": null,
-                "price": 1.27,
-                "book": "Betfair"
-              },
-              {
-                "name": "Draw",
-                "point": null,
-                "price": 17,
-                "book": "Ladbrokes"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "FC Barcelona Bàsquet",
-                "point": 9.5,
-                "price": 1.85,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Real Madrid",
-                "point": -9.5,
-                "price": 1.98,
-                "book": "BetMGM"
-              },
-              {
-                "name": "FC Barcelona Bàsquet",
-                "point": 9,
-                "price": 1.93,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Real Madrid",
-                "point": -9,
-                "price": 1.92,
-                "book": "BetOnline.ag"
-              },
-              {
-                "name": "FC Barcelona Bàsquet",
-                "point": 12.5,
-                "price": 1.53,
-                "book": "Coral"
-              },
-              {
-                "name": "Real Madrid",
-                "point": -12.5,
-                "price": 2.3,
-                "book": "Coral"
-              },
-              {
-                "name": "FC Barcelona Bàsquet",
-                "point": 8.5,
-                "price": 1.95,
-                "book": "DraftKings"
-              },
-              {
-                "name": "Real Madrid",
-                "point": -8.5,
-                "price": 1.87,
-                "book": "DraftKings"
-              },
-              {
-                "name": "FC Barcelona Bàsquet",
-                "point": 10,
-                "price": 1.86,
-                "book": "Matchbook"
-              },
-              {
-                "name": "Real Madrid",
-                "point": -10,
-                "price": 2,
-                "book": "Matchbook"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 183.5,
-                "price": 2.03,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Under",
-                "point": 183.5,
-                "price": 1.86,
-                "book": "Betsson"
-              },
-              {
-                "name": "Over",
-                "point": 182.5,
-                "price": 1.94,
-                "book": "Matchbook"
-              },
-              {
-                "name": "Under",
-                "point": 182.5,
-                "price": 1.95,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Over",
-                "point": 179.5,
-                "price": 1.61,
-                "book": "Coral"
-              },
-              {
-                "name": "Under",
-                "point": 179.5,
-                "price": 2.1,
-                "book": "Coral"
-              },
-              {
-                "name": "Over",
-                "point": 183,
-                "price": 1.83,
-                "book": "MyBookie.ag"
-              },
-              {
-                "name": "Under",
-                "point": 183,
-                "price": 1.87,
-                "book": "MyBookie.ag"
-              }
-            ]
-          }
-        },
-        {
-          "id": "1541d25fb5afda8a9ce685cb59af2ac6",
-          "league": "Basketball Euroleague",
-          "commence": "2026-12-03T20:00:00Z",
-          "home": "Virtus Segafredo Bologna",
-          "away": "KK Partizan NIS",
-          "markets": {
-            "h2h": [
-              {
-                "name": "KK Partizan NIS",
-                "point": null,
-                "price": 2.2,
-                "book": "Betfair"
-              },
-              {
-                "name": "Virtus Segafredo Bologna",
-                "point": null,
-                "price": 1.79,
-                "book": "Betfair"
-              },
-              {
-                "name": "Draw",
-                "point": null,
-                "price": 10,
-                "book": "Ladbrokes"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "KK Partizan NIS",
-                "point": 2.5,
-                "price": 1.91,
-                "book": "Matchbook"
-              },
-              {
-                "name": "Virtus Segafredo Bologna",
-                "point": -2.5,
-                "price": 1.95,
-                "book": "BetMGM"
-              },
-              {
-                "name": "KK Partizan NIS",
-                "point": 7.5,
-                "price": 1.4,
-                "book": "Coral"
-              },
-              {
-                "name": "Virtus Segafredo Bologna",
-                "point": -7.5,
-                "price": 2.7,
-                "book": "Coral"
-              },
-              {
-                "name": "KK Partizan NIS",
-                "point": 1.5,
-                "price": 1.96,
-                "book": "Marathon Bet"
-              },
-              {
-                "name": "Virtus Segafredo Bologna",
-                "point": -1.5,
-                "price": 1.91,
-                "book": "Unibet (NL)"
-              },
-              {
-                "name": "KK Partizan NIS",
-                "point": 2,
-                "price": 1.94,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Virtus Segafredo Bologna",
-                "point": -2,
-                "price": 1.91,
-                "book": "BetOnline.ag"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 167.5,
-                "price": 1.95,
-                "book": "Marathon Bet"
-              },
-              {
-                "name": "Under",
-                "point": 167.5,
-                "price": 1.95,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Over",
-                "point": 167,
-                "price": 1.94,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Under",
-                "point": 167,
-                "price": 1.91,
-                "book": "GTbets"
-              },
-              {
-                "name": "Over",
-                "point": 166.5,
-                "price": 1.89,
-                "book": "Matchbook"
-              },
-              {
-                "name": "Under",
-                "point": 166.5,
-                "price": 1.96,
-                "book": "Matchbook"
-              }
-            ]
-          }
-        },
-        {
-          "id": "7a79498f7d917143e130d512d0521bbe",
-          "league": "Basketball Euroleague",
-          "commence": "2026-12-03T20:00:00Z",
-          "home": "Saski Baskonia",
-          "away": "Maccabi Tel Aviv",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Maccabi Tel Aviv",
-                "point": null,
-                "price": 2,
-                "book": "Ladbrokes"
-              },
-              {
-                "name": "Saski Baskonia",
-                "point": null,
-                "price": 2.02,
-                "book": "Betfair"
-              },
-              {
-                "name": "Draw",
-                "point": null,
-                "price": 11,
-                "book": "Ladbrokes"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Maccabi Tel Aviv",
-                "point": -1.5,
-                "price": 2,
-                "book": "DraftKings"
-              },
-              {
-                "name": "Saski Baskonia",
-                "point": 1.5,
-                "price": 1.83,
-                "book": "Casumo"
-              },
-              {
-                "name": "Maccabi Tel Aviv",
-                "point": 1,
-                "price": 1.85,
-                "book": "GTbets"
-              },
-              {
-                "name": "Saski Baskonia",
-                "point": -1,
-                "price": 1.92,
-                "book": "GTbets"
-              },
-              {
-                "name": "Maccabi Tel Aviv",
-                "point": 6.5,
-                "price": 1.4,
-                "book": "Coral"
-              },
-              {
-                "name": "Saski Baskonia",
-                "point": -6.5,
-                "price": 2.75,
-                "book": "Coral"
-              },
-              {
-                "name": "Maccabi Tel Aviv",
-                "point": 1.5,
-                "price": 1.83,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Saski Baskonia",
-                "point": -1.5,
-                "price": 2,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Maccabi Tel Aviv",
-                "point": -0.5,
-                "price": 1.88,
-                "book": "Unibet (NL)"
-              },
-              {
-                "name": "Saski Baskonia",
-                "point": 0.5,
-                "price": 1.92,
-                "book": "Unibet (NL)"
-              },
-              {
-                "name": "Maccabi Tel Aviv",
-                "point": 0.5,
-                "price": 1.88,
-                "book": "BetRivers"
-              },
-              {
-                "name": "Saski Baskonia",
-                "point": -0.5,
-                "price": 1.92,
-                "book": "BetRivers"
-              },
-              {
-                "name": "Maccabi Tel Aviv",
-                "point": -1,
-                "price": 1.95,
-                "book": "Matchbook"
-              },
-              {
-                "name": "Saski Baskonia",
-                "point": 1,
-                "price": 1.9,
-                "book": "Pinnacle"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 175.5,
-                "price": 1.96,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Under",
-                "point": 175.5,
-                "price": 1.93,
-                "book": "BetOnline.ag"
-              },
-              {
-                "name": "Over",
-                "point": 176.5,
-                "price": 1.9,
-                "book": "Marathon Bet"
-              },
-              {
-                "name": "Under",
-                "point": 176.5,
-                "price": 1.87,
-                "book": "Marathon Bet"
-              },
-              {
-                "name": "Over",
-                "point": 174.5,
-                "price": 1.87,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Under",
-                "point": 174.5,
-                "price": 2,
-                "book": "Matchbook"
-              },
-              {
-                "name": "Over",
-                "point": 173.5,
-                "price": 1.73,
-                "book": "Coral"
-              },
-              {
-                "name": "Under",
-                "point": 173.5,
-                "price": 1.95,
-                "book": "Coral"
-              },
-              {
-                "name": "Over",
-                "point": 175,
-                "price": 1.91,
-                "book": "Bovada"
-              },
-              {
-                "name": "Under",
-                "point": 175,
-                "price": 1.91,
-                "book": "Bovada"
-              },
-              {
-                "name": "Over",
-                "point": 176,
-                "price": 1.83,
-                "book": "BetUS"
-              },
-              {
-                "name": "Under",
-                "point": 176,
-                "price": 1.88,
-                "book": "BetUS"
-              }
-            ]
-          }
-        },
-        {
           "id": "019d35864041ace9e783a4c6afa43b22",
           "league": "Basketball Euroleague",
           "commence": "2026-12-04T17:00:00Z",
@@ -1704,96 +492,186 @@
               {
                 "name": "Beşiktaş J.K.",
                 "point": null,
-                "price": 3.2,
-                "book": "BetMGM"
+                "price": 11,
+                "book": "Betfair"
               },
               {
                 "name": "Panathinaikos",
                 "point": null,
-                "price": 1.39,
-                "book": "1xBet"
-              },
-              {
-                "name": "Draw",
-                "point": null,
-                "price": 15,
-                "book": "Ladbrokes"
+                "price": 1.38,
+                "book": "Pinnacle"
               }
             ],
             "spreads": [
               {
                 "name": "Beşiktaş J.K.",
+                "point": 7.5,
+                "price": 1.95,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Panathinaikos",
+                "point": -7.5,
+                "price": 2,
+                "book": "888sport"
+              },
+              {
+                "name": "Beşiktaş J.K.",
                 "point": 6.5,
-                "price": 1.91,
-                "book": "BetMGM"
+                "price": 2,
+                "book": "DraftKings"
               },
               {
                 "name": "Panathinaikos",
                 "point": -6.5,
-                "price": 1.96,
-                "book": "FanDuel"
+                "price": 1.85,
+                "book": "BetMGM"
               },
               {
                 "name": "Beşiktaş J.K.",
-                "point": 6,
-                "price": 1.86,
-                "book": "GTbets"
+                "point": 5.5,
+                "price": 2.75,
+                "book": "Betsson"
               },
               {
                 "name": "Panathinaikos",
-                "point": -6,
-                "price": 1.89,
-                "book": "GTbets"
+                "point": -5.5,
+                "price": 1.61,
+                "book": "Coral"
               },
               {
                 "name": "Beşiktaş J.K.",
-                "point": -1.5,
-                "price": 3.2,
-                "book": "Coral"
+                "point": 20.5,
+                "price": 1.03,
+                "book": "Nordic Bet"
               },
               {
                 "name": "Panathinaikos",
-                "point": 1.5,
-                "price": 1.3,
-                "book": "Coral"
+                "point": -20.5,
+                "price": 8,
+                "book": "Nordic Bet"
+              },
+              {
+                "name": "Beşiktaş J.K.",
+                "point": 7,
+                "price": 1.74,
+                "book": "Matchbook"
+              },
+              {
+                "name": "Panathinaikos",
+                "point": -7,
+                "price": 1.88,
+                "book": "Matchbook"
+              },
+              {
+                "name": "Beşiktaş J.K.",
+                "point": 4,
+                "price": 1.83,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Panathinaikos",
+                "point": -4,
+                "price": 1.92,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Beşiktaş J.K.",
+                "point": 9.5,
+                "price": 1.83,
+                "book": "Bovada"
+              },
+              {
+                "name": "Panathinaikos",
+                "point": -9.5,
+                "price": 1.91,
+                "book": "Bovada"
               }
             ],
             "totals": [
               {
                 "name": "Over",
-                "point": 166.5,
-                "price": 1.91,
-                "book": "BetMGM"
+                "point": 153.5,
+                "price": 1.88,
+                "book": "Unibet (NL)"
               },
               {
                 "name": "Under",
-                "point": 166.5,
-                "price": 1.94,
-                "book": "FanDuel"
+                "point": 153.5,
+                "price": 1.93,
+                "book": "DraftKings"
               },
               {
                 "name": "Over",
-                "point": 167.5,
+                "point": 154.5,
                 "price": 1.91,
                 "book": "William Hill"
               },
               {
                 "name": "Under",
-                "point": 167.5,
+                "point": 154.5,
                 "price": 1.8,
                 "book": "William Hill"
               },
               {
                 "name": "Over",
-                "point": 164.5,
-                "price": 1.7,
-                "book": "Coral"
+                "point": 148.5,
+                "price": 1.32,
+                "book": "Betsson"
               },
               {
                 "name": "Under",
-                "point": 164.5,
-                "price": 2,
+                "point": 148.5,
+                "price": 2.85,
+                "book": "Betsson"
+              },
+              {
+                "name": "Over",
+                "point": 168.5,
+                "price": 9,
+                "book": "Nordic Bet"
+              },
+              {
+                "name": "Under",
+                "point": 168.5,
+                "price": 1.02,
+                "book": "Nordic Bet"
+              },
+              {
+                "name": "Over",
+                "point": 152.5,
+                "price": 1.87,
+                "book": "Bovada"
+              },
+              {
+                "name": "Under",
+                "point": 152.5,
+                "price": 2.05,
                 "book": "Coral"
+              },
+              {
+                "name": "Over",
+                "point": 155.5,
+                "price": 1.93,
+                "book": "Marathon Bet"
+              },
+              {
+                "name": "Under",
+                "point": 155.5,
+                "price": 1.82,
+                "book": "Marathon Bet"
+              },
+              {
+                "name": "Over",
+                "point": 151.5,
+                "price": 1.9,
+                "book": "MyBookie.ag"
+              },
+              {
+                "name": "Under",
+                "point": 151.5,
+                "price": 1.89,
+                "book": "Pinnacle"
               }
             ]
           }
@@ -1809,84 +687,186 @@
               {
                 "name": "Dubai Basketball",
                 "point": null,
-                "price": 2.62,
-                "book": "FanDuel"
+                "price": 1.17,
+                "book": "Pinnacle"
               },
               {
                 "name": "Žalgiris",
                 "point": null,
-                "price": 1.55,
-                "book": "Ladbrokes"
-              },
-              {
-                "name": "Draw",
-                "point": null,
-                "price": 12,
-                "book": "Ladbrokes"
+                "price": 17,
+                "book": "Betsson"
               }
             ],
             "spreads": [
               {
                 "name": "Dubai Basketball",
-                "point": 4.5,
+                "point": -16.5,
                 "price": 1.91,
-                "book": "Coolbet"
+                "book": "William Hill"
               },
               {
                 "name": "Žalgiris",
-                "point": -4.5,
-                "price": 1.98,
+                "point": 16.5,
+                "price": 1.83,
+                "book": "Unibet (NL)"
+              },
+              {
+                "name": "Dubai Basketball",
+                "point": -18.5,
+                "price": 1.95,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Žalgiris",
+                "point": 18.5,
+                "price": 1.91,
                 "book": "BetMGM"
               },
               {
                 "name": "Dubai Basketball",
-                "point": 9.5,
-                "price": 1.4,
+                "point": -10.5,
+                "price": 1.16,
+                "book": "Betsson"
+              },
+              {
+                "name": "Žalgiris",
+                "point": 10.5,
+                "price": 4,
+                "book": "Betsson"
+              },
+              {
+                "name": "Dubai Basketball",
+                "point": -6.5,
+                "price": 1.04,
+                "book": "Nordic Bet"
+              },
+              {
+                "name": "Žalgiris",
+                "point": 6.5,
+                "price": 7,
+                "book": "Nordic Bet"
+              },
+              {
+                "name": "Dubai Basketball",
+                "point": -20.5,
+                "price": 2.2,
                 "book": "Coral"
               },
               {
                 "name": "Žalgiris",
-                "point": -9.5,
-                "price": 2.7,
+                "point": 20.5,
+                "price": 1.57,
                 "book": "Coral"
+              },
+              {
+                "name": "Dubai Basketball",
+                "point": -14.5,
+                "price": 1.85,
+                "book": "Marathon Bet"
+              },
+              {
+                "name": "Žalgiris",
+                "point": 14.5,
+                "price": 1.89,
+                "book": "Marathon Bet"
+              },
+              {
+                "name": "Dubai Basketball",
+                "point": -11.5,
+                "price": 1.87,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Žalgiris",
+                "point": 11.5,
+                "price": 1.87,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Dubai Basketball",
+                "point": -19.5,
+                "price": 1.87,
+                "book": "Bovada"
+              },
+              {
+                "name": "Žalgiris",
+                "point": 19.5,
+                "price": 1.87,
+                "book": "Bovada"
+              },
+              {
+                "name": "Dubai Basketball",
+                "point": -13.5,
+                "price": 1.85,
+                "book": "MyBookie.ag"
+              },
+              {
+                "name": "Žalgiris",
+                "point": 13.5,
+                "price": 1.85,
+                "book": "MyBookie.ag"
               }
             ],
             "totals": [
               {
                 "name": "Over",
-                "point": 174.5,
+                "point": 177.5,
                 "price": 1.93,
-                "book": "GTbets"
+                "book": "DraftKings"
               },
               {
                 "name": "Under",
-                "point": 174.5,
-                "price": 1.93,
+                "point": 177.5,
+                "price": 1.87,
+                "book": "Bovada"
+              },
+              {
+                "name": "Over",
+                "point": 176.5,
+                "price": 1.87,
                 "book": "Unibet (NL)"
               },
               {
+                "name": "Under",
+                "point": 176.5,
+                "price": 1.95,
+                "book": "FanDuel"
+              },
+              {
                 "name": "Over",
-                "point": 172.5,
-                "price": 1.7,
+                "point": 187.5,
+                "price": 3.4,
+                "book": "Betsson"
+              },
+              {
+                "name": "Under",
+                "point": 187.5,
+                "price": 1.22,
+                "book": "Betsson"
+              },
+              {
+                "name": "Over",
+                "point": 180.5,
+                "price": 2.1,
                 "book": "Coral"
               },
               {
                 "name": "Under",
-                "point": 172.5,
-                "price": 2,
+                "point": 180.5,
+                "price": 1.61,
                 "book": "Coral"
               },
               {
                 "name": "Over",
-                "point": 174,
+                "point": 178.5,
                 "price": 1.91,
-                "book": "BetOnline.ag"
+                "book": "BetMGM"
               },
               {
                 "name": "Under",
-                "point": 174,
-                "price": 1.91,
-                "book": "BetOnline.ag"
+                "point": 178.5,
+                "price": 1.87,
+                "book": "Pinnacle"
               }
             ]
           }
@@ -1903,83 +883,143 @@
                 "name": "ASVEL Lyon Villeurbanne",
                 "point": null,
                 "price": 13,
-                "book": "Ladbrokes"
+                "book": "Smarkets"
               },
               {
                 "name": "Olympiacos",
                 "point": null,
                 "price": 1.08,
-                "book": "DraftKings"
+                "book": "Unibet (NL)"
               },
               {
                 "name": "Draw",
                 "point": null,
-                "price": 19,
+                "price": 23,
                 "book": "Ladbrokes"
               }
             ],
             "spreads": [
               {
                 "name": "ASVEL Lyon Villeurbanne",
-                "point": 15.5,
+                "point": 14.5,
+                "price": 1.93,
+                "book": "1xBet"
+              },
+              {
+                "name": "Olympiacos",
+                "point": -14.5,
+                "price": 1.82,
+                "book": "1xBet"
+              },
+              {
+                "name": "ASVEL Lyon Villeurbanne",
+                "point": 16.5,
+                "price": 1.93,
+                "book": "DraftKings"
+              },
+              {
+                "name": "Olympiacos",
+                "point": -16.5,
+                "price": 2,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "ASVEL Lyon Villeurbanne",
+                "point": 16,
                 "price": 1.91,
-                "book": "BetMGM"
+                "book": "Bovada"
+              },
+              {
+                "name": "Olympiacos",
+                "point": -16,
+                "price": 1.93,
+                "book": "GTbets"
+              },
+              {
+                "name": "ASVEL Lyon Villeurbanne",
+                "point": 21.5,
+                "price": 1.44,
+                "book": "Coral"
+              },
+              {
+                "name": "Olympiacos",
+                "point": -21.5,
+                "price": 2.6,
+                "book": "Coral"
+              },
+              {
+                "name": "ASVEL Lyon Villeurbanne",
+                "point": 15.5,
+                "price": 1.93,
+                "book": "Unibet (NL)"
               },
               {
                 "name": "Olympiacos",
                 "point": -15.5,
-                "price": 1.95,
-                "book": "DraftKings"
-              },
-              {
-                "name": "ASVEL Lyon Villeurbanne",
-                "point": 15,
-                "price": 1.93,
-                "book": "BetOnline.ag"
-              },
-              {
-                "name": "Olympiacos",
-                "point": -15,
-                "price": 1.89,
-                "book": "BetOnline.ag"
-              },
-              {
-                "name": "ASVEL Lyon Villeurbanne",
-                "point": 18.5,
-                "price": 1.55,
-                "book": "Coral"
-              },
-              {
-                "name": "Olympiacos",
-                "point": -18.5,
-                "price": 2.25,
-                "book": "Coral"
+                "price": 1.87,
+                "book": "Unibet (NL)"
               }
             ],
             "totals": [
               {
                 "name": "Over",
                 "point": 171.5,
-                "price": 1.91,
-                "book": "BetMGM"
+                "price": 1.64,
+                "book": "1xBet"
               },
               {
                 "name": "Under",
                 "point": 171.5,
-                "price": 1.94,
-                "book": "FanDuel"
+                "price": 2.17,
+                "book": "1xBet"
+              },
+              {
+                "name": "Over",
+                "point": 175.5,
+                "price": 1.98,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Under",
+                "point": 175.5,
+                "price": 1.93,
+                "book": "BetOnline.ag"
+              },
+              {
+                "name": "Over",
+                "point": 175,
+                "price": 1.91,
+                "book": "Bovada"
+              },
+              {
+                "name": "Under",
+                "point": 175,
+                "price": 1.91,
+                "book": "Bovada"
               },
               {
                 "name": "Over",
                 "point": 167.5,
-                "price": 1.57,
+                "price": 1.4,
                 "book": "Coral"
               },
               {
                 "name": "Under",
                 "point": 167.5,
-                "price": 2.2,
+                "price": 2.75,
                 "book": "Coral"
+              },
+              {
+                "name": "Over",
+                "point": 174.5,
+                "price": 1.83,
+                "book": "BetMGM"
+              },
+              {
+                "name": "Under",
+                "point": 174.5,
+                "price": 2,
+                "book": "BetMGM"
               }
             ]
           }
@@ -1990,98 +1030,431 @@
       "league": "NCAAB",
       "games": [
         {
-          "id": "eb41220c264ba40ec26945ff469374f3",
+          "id": "479a978794881ed9a166807143997ea7",
           "league": "NCAAB",
-          "commence": "2026-12-03T23:00:00Z",
-          "home": "Indiana Hoosiers",
-          "away": "Western Illinois Leathernecks",
+          "commence": "2026-12-04T23:00:00Z",
+          "home": "Bryant Bulldogs",
+          "away": "Brown Bears",
           "markets": {
             "h2h": [
               {
-                "name": "Indiana Hoosiers",
+                "name": "Brown Bears",
                 "point": null,
-                "price": 1,
-                "book": "BoyleSports"
+                "price": 2.15,
+                "book": "GTbets"
               },
               {
-                "name": "Western Illinois Leathernecks",
+                "name": "Bryant Bulldogs",
                 "point": null,
-                "price": 201,
-                "book": "Paddy Power"
+                "price": 1.77,
+                "book": "BetOnline.ag"
               }
             ],
             "spreads": [
               {
-                "name": "Indiana Hoosiers",
-                "point": -37,
+                "name": "Brown Bears",
+                "point": 2,
                 "price": 1.94,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Western Illinois Leathernecks",
-                "point": 37,
-                "price": 1.99,
                 "book": "LowVig.ag"
               },
               {
-                "name": "Indiana Hoosiers",
-                "point": -37.5,
+                "name": "Bryant Bulldogs",
+                "point": -2,
                 "price": 1.94,
-                "book": "DraftKings"
+                "book": "LowVig.ag"
               },
               {
-                "name": "Western Illinois Leathernecks",
-                "point": 37.5,
-                "price": 1.91,
+                "name": "Brown Bears",
+                "point": 6.5,
+                "price": 1.44,
+                "book": "Coral"
+              },
+              {
+                "name": "Bryant Bulldogs",
+                "point": -6.5,
+                "price": 2.5,
+                "book": "Coral"
+              },
+              {
+                "name": "Brown Bears",
+                "point": 2.5,
+                "price": 1.88,
                 "book": "FanDuel"
               },
               {
-                "name": "Indiana Hoosiers",
-                "point": -35.5,
-                "price": 1.68,
-                "book": "Unibet (NL)"
+                "name": "Bryant Bulldogs",
+                "point": -2.5,
+                "price": 2,
+                "book": "888sport"
               },
               {
-                "name": "Western Illinois Leathernecks",
-                "point": 35.5,
-                "price": 2.18,
-                "book": "Unibet (NL)"
+                "name": "Brown Bears",
+                "point": 1.5,
+                "price": 1.93,
+                "book": "BetRivers"
+              },
+              {
+                "name": "Bryant Bulldogs",
+                "point": -1.5,
+                "price": 1.85,
+                "book": "BetRivers"
               }
             ],
             "totals": [
               {
                 "name": "Over",
-                "point": 142.5,
+                "point": 136,
                 "price": 1.88,
                 "book": "LowVig.ag"
               },
               {
                 "name": "Under",
-                "point": 142.5,
+                "point": 136,
                 "price": 1.97,
                 "book": "LowVig.ag"
               },
               {
                 "name": "Over",
-                "point": 143.5,
-                "price": 1.96,
+                "point": 133.5,
+                "price": 1.6,
+                "book": "Coral"
+              },
+              {
+                "name": "Under",
+                "point": 133.5,
+                "price": 2.15,
+                "book": "Coral"
+              },
+              {
+                "name": "Over",
+                "point": 136.5,
+                "price": 1.92,
+                "book": "GTbets"
+              },
+              {
+                "name": "Under",
+                "point": 136.5,
+                "price": 1.95,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Over",
+                "point": 137,
+                "price": 1.95,
                 "book": "Pinnacle"
               },
               {
                 "name": "Under",
-                "point": 143.5,
-                "price": 1.98,
+                "point": 137,
+                "price": 1.87,
+                "book": "Pinnacle"
+              }
+            ]
+          }
+        },
+        {
+          "id": "717863657a9295fdab358f1a1381eaef",
+          "league": "NCAAB",
+          "commence": "2026-12-04T23:00:00Z",
+          "home": "New Haven Chargers",
+          "away": "Columbia Lions",
+          "markets": {
+            "h2h": [
+              {
+                "name": "Columbia Lions",
+                "point": null,
+                "price": 1.26,
+                "book": "FanDuel"
+              },
+              {
+                "name": "New Haven Chargers",
+                "point": null,
+                "price": 4.3,
+                "book": "DraftKings"
+              }
+            ],
+            "spreads": [
+              {
+                "name": "Columbia Lions",
+                "point": -8.5,
+                "price": 1.99,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "New Haven Chargers",
+                "point": 8.5,
+                "price": 1.91,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Columbia Lions",
+                "point": -5.5,
+                "price": 1.5,
+                "book": "Coral"
+              },
+              {
+                "name": "New Haven Chargers",
+                "point": 5.5,
+                "price": 2.37,
+                "book": "Coral"
+              }
+            ],
+            "totals": [
+              {
+                "name": "Over",
+                "point": 129,
+                "price": 1.88,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Under",
+                "point": 129,
+                "price": 1.97,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Over",
+                "point": 127.5,
+                "price": 1.65,
+                "book": "Coral"
+              },
+              {
+                "name": "Under",
+                "point": 127.5,
+                "price": 2.05,
+                "book": "Coral"
+              },
+              {
+                "name": "Over",
+                "point": 129.5,
+                "price": 1.94,
+                "book": "LiveScore Bet"
+              },
+              {
+                "name": "Under",
+                "point": 129.5,
+                "price": 1.95,
+                "book": "FanDuel"
+              }
+            ]
+          }
+        },
+        {
+          "id": "0d7aff884b5fc337cc9638e570b4fa80",
+          "league": "NCAAB",
+          "commence": "2026-12-04T23:00:00Z",
+          "home": "Grambling St Tigers",
+          "away": "Tennessee St Tigers",
+          "markets": {
+            "h2h": [
+              {
+                "name": "Grambling St Tigers",
+                "point": null,
+                "price": 3.9,
+                "book": "Everygame"
+              },
+              {
+                "name": "Tennessee St Tigers",
+                "point": null,
+                "price": 1.31,
+                "book": "BetMGM"
+              }
+            ],
+            "spreads": [
+              {
+                "name": "Grambling St Tigers",
+                "point": 7.5,
+                "price": 1.99,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Tennessee St Tigers",
+                "point": -7.5,
+                "price": 1.92,
+                "book": "GTbets"
+              },
+              {
+                "name": "Grambling St Tigers",
+                "point": 10.5,
+                "price": 1.53,
+                "book": "Coral"
+              },
+              {
+                "name": "Tennessee St Tigers",
+                "point": -10.5,
+                "price": 2.3,
+                "book": "Coral"
+              },
+              {
+                "name": "Grambling St Tigers",
+                "point": 8,
+                "price": 1.93,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Tennessee St Tigers",
+                "point": -8,
+                "price": 1.92,
+                "book": "Pinnacle"
+              }
+            ],
+            "totals": [
+              {
+                "name": "Over",
+                "point": 154,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Under",
+                "point": 154,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Over",
+                "point": 154.5,
+                "price": 1.93,
+                "book": "DraftKings"
+              },
+              {
+                "name": "Under",
+                "point": 154.5,
+                "price": 1.95,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Over",
+                "point": 157.5,
+                "price": 2.15,
+                "book": "Coral"
+              },
+              {
+                "name": "Under",
+                "point": 157.5,
+                "price": 1.6,
+                "book": "Coral"
+              }
+            ]
+          }
+        },
+        {
+          "id": "d764ede801e5af1168884ebcd2dab381",
+          "league": "NCAAB",
+          "commence": "2026-12-04T23:30:00Z",
+          "home": "Niagara Purple Eagles",
+          "away": "Mt. St. Mary's Mountaineers",
+          "markets": {
+            "h2h": [
+              {
+                "name": "Mt. St. Mary's Mountaineers",
+                "point": null,
+                "price": 2.2,
+                "book": "Everygame"
+              },
+              {
+                "name": "Niagara Purple Eagles",
+                "point": null,
+                "price": 1.81,
+                "book": "Pinnacle"
+              }
+            ],
+            "spreads": [
+              {
+                "name": "Mt. St. Mary's Mountaineers",
+                "point": 2,
+                "price": 1.92,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Niagara Purple Eagles",
+                "point": -2,
+                "price": 1.97,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Mt. St. Mary's Mountaineers",
+                "point": 2.5,
+                "price": 1.91,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Niagara Purple Eagles",
+                "point": -2.5,
+                "price": 2,
+                "book": "888sport"
+              },
+              {
+                "name": "Mt. St. Mary's Mountaineers",
+                "point": 4.5,
+                "price": 1.6,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Niagara Purple Eagles",
+                "point": -4.5,
+                "price": 2.15,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Mt. St. Mary's Mountaineers",
+                "point": 1.5,
+                "price": 1.9,
+                "book": "Nordic Bet"
+              },
+              {
+                "name": "Niagara Purple Eagles",
+                "point": -1.5,
+                "price": 1.8,
+                "book": "Nordic Bet"
+              }
+            ],
+            "totals": [
+              {
+                "name": "Over",
+                "point": 144.5,
+                "price": 1.91,
+                "book": "BetUS"
+              },
+              {
+                "name": "Under",
+                "point": 144.5,
+                "price": 1.95,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Over",
+                "point": 145.5,
+                "price": 1.95,
+                "book": "BetMGM"
+              },
+              {
+                "name": "Under",
+                "point": 145.5,
+                "price": 1.89,
                 "book": "Virgin Bet"
               },
               {
                 "name": "Over",
-                "point": 143,
+                "point": 141.5,
+                "price": 1.57,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Under",
+                "point": 141.5,
+                "price": 2.25,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Over",
+                "point": 145,
                 "price": 1.91,
                 "book": "Bovada"
               },
               {
                 "name": "Under",
-                "point": 143,
+                "point": 145,
                 "price": 1.91,
                 "book": "Bovada"
               }
@@ -2089,60 +1462,1464 @@
           }
         },
         {
-          "id": "666c5f86d3a66590f5bfd9a9c81bb436",
+          "id": "7ffdaf144caf6d5958269a1c24a56d02",
           "league": "NCAAB",
-          "commence": "2026-12-03T23:00:00Z",
-          "home": "Vermont Catamounts",
-          "away": "Princeton Tigers",
+          "commence": "2026-12-05T00:00:00Z",
+          "home": "Canisius Golden Griffins",
+          "away": "Rider Broncs",
           "markets": {
             "h2h": [
               {
-                "name": "Princeton Tigers",
+                "name": "Canisius Golden Griffins",
                 "point": null,
-                "price": 1.82,
+                "price": 1.67,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Rider Broncs",
+                "point": null,
+                "price": 2.4,
+                "book": "Betway"
+              }
+            ],
+            "spreads": [
+              {
+                "name": "Canisius Golden Griffins",
+                "point": -3,
+                "price": 1.94,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Rider Broncs",
+                "point": 3,
+                "price": 1.94,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Canisius Golden Griffins",
+                "point": -3.5,
+                "price": 2,
+                "book": "888sport"
+              },
+              {
+                "name": "Rider Broncs",
+                "point": 3.5,
+                "price": 1.88,
+                "book": "GTbets"
+              },
+              {
+                "name": "Canisius Golden Griffins",
+                "point": -4.5,
+                "price": 2,
+                "book": "Coral"
+              },
+              {
+                "name": "Rider Broncs",
+                "point": 4.5,
+                "price": 1.7,
+                "book": "Coral"
+              },
+              {
+                "name": "Canisius Golden Griffins",
+                "point": -2.5,
+                "price": 1.85,
+                "book": "BetRivers"
+              },
+              {
+                "name": "Rider Broncs",
+                "point": 2.5,
+                "price": 1.94,
+                "book": "BetRivers"
+              }
+            ],
+            "totals": [
+              {
+                "name": "Over",
+                "point": 139,
+                "price": 1.97,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Under",
+                "point": 139,
+                "price": 1.88,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Over",
+                "point": 139.5,
+                "price": 1.95,
+                "book": "BetMGM"
+              },
+              {
+                "name": "Under",
+                "point": 139.5,
+                "price": 1.93,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Over",
+                "point": 136.5,
+                "price": 1.65,
+                "book": "Coral"
+              },
+              {
+                "name": "Under",
+                "point": 136.5,
+                "price": 2.1,
+                "book": "Coral"
+              },
+              {
+                "name": "Over",
+                "point": 140.5,
+                "price": 1.92,
+                "book": "LiveScore Bet"
+              },
+              {
+                "name": "Under",
+                "point": 140.5,
+                "price": 1.91,
+                "book": "LiveScore Bet"
+              }
+            ]
+          }
+        },
+        {
+          "id": "8ebfb5b1ec8cc4e7b30a7778870c59b9",
+          "league": "NCAAB",
+          "commence": "2026-12-05T00:00:00Z",
+          "home": "Duke Blue Devils",
+          "away": "Harvard Crimson",
+          "markets": {
+            "h2h": [
+              {
+                "name": "Duke Blue Devils",
+                "point": null,
+                "price": 1,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Harvard Crimson",
+                "point": null,
+                "price": 100,
+                "book": "1xBet"
+              }
+            ],
+            "spreads": [
+              {
+                "name": "Duke Blue Devils",
+                "point": -32,
+                "price": 1.94,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Harvard Crimson",
+                "point": 32,
+                "price": 1.95,
+                "book": "Bovada"
+              },
+              {
+                "name": "Duke Blue Devils",
+                "point": -31.5,
+                "price": 1.88,
                 "book": "DraftKings"
               },
               {
-                "name": "Vermont Catamounts",
+                "name": "Harvard Crimson",
+                "point": 31.5,
+                "price": 2,
+                "book": "1xBet"
+              },
+              {
+                "name": "Duke Blue Devils",
+                "point": -32.5,
+                "price": 1.98,
+                "book": "BetMGM"
+              },
+              {
+                "name": "Harvard Crimson",
+                "point": 32.5,
+                "price": 1.89,
+                "book": "BetRivers"
+              },
+              {
+                "name": "Duke Blue Devils",
+                "point": -35.5,
+                "price": 2.3,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Harvard Crimson",
+                "point": 35.5,
+                "price": 1.53,
+                "book": "Ladbrokes"
+              }
+            ],
+            "totals": [
+              {
+                "name": "Over",
+                "point": 141,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Under",
+                "point": 141,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Over",
+                "point": 139.5,
+                "price": 1.87,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Under",
+                "point": 139.5,
+                "price": 1.95,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Over",
+                "point": 140.5,
+                "price": 1.91,
+                "book": "BetMGM"
+              },
+              {
+                "name": "Under",
+                "point": 140.5,
+                "price": 1.95,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Over",
+                "point": 137.5,
+                "price": 1.6,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Under",
+                "point": 137.5,
+                "price": 2.15,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Over",
+                "point": 141.5,
+                "price": 1.9,
+                "book": "LiveScore Bet"
+              },
+              {
+                "name": "Under",
+                "point": 141.5,
+                "price": 1.93,
+                "book": "LiveScore Bet"
+              }
+            ]
+          }
+        },
+        {
+          "id": "9d36d4750cce93f27b6557a2e1d504e9",
+          "league": "NCAAB",
+          "commence": "2026-12-05T00:00:00Z",
+          "home": "Fairfield Stags",
+          "away": "Manhattan Jaspers",
+          "markets": {
+            "h2h": [
+              {
+                "name": "Fairfield Stags",
                 "point": null,
+                "price": 1.29,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Manhattan Jaspers",
+                "point": null,
+                "price": 4.2,
+                "book": "BetAnything"
+              }
+            ],
+            "spreads": [
+              {
+                "name": "Fairfield Stags",
+                "point": -8,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Manhattan Jaspers",
+                "point": 8,
+                "price": 1.96,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Fairfield Stags",
+                "point": -7.5,
+                "price": 1.85,
+                "book": "Unibet (NL)"
+              },
+              {
+                "name": "Manhattan Jaspers",
+                "point": 7.5,
+                "price": 2,
+                "book": "1xBet"
+              },
+              {
+                "name": "Fairfield Stags",
+                "point": -8.5,
+                "price": 1.95,
+                "book": "Casumo"
+              },
+              {
+                "name": "Manhattan Jaspers",
+                "point": 8.5,
+                "price": 1.92,
+                "book": "GTbets"
+              },
+              {
+                "name": "Fairfield Stags",
+                "point": -11.5,
+                "price": 2.3,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Manhattan Jaspers",
+                "point": 11.5,
+                "price": 1.5,
+                "book": "Ladbrokes"
+              }
+            ],
+            "totals": [
+              {
+                "name": "Over",
+                "point": 143.5,
+                "price": 1.95,
+                "book": "Virgin Bet"
+              },
+              {
+                "name": "Under",
+                "point": 143.5,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Over",
+                "point": 146.5,
+                "price": 2.15,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Under",
+                "point": 146.5,
+                "price": 1.6,
+                "book": "Ladbrokes"
+              }
+            ]
+          }
+        },
+        {
+          "id": "40c2f1133504f3197471f5f6b25022bc",
+          "league": "NCAAB",
+          "commence": "2026-12-05T00:00:00Z",
+          "home": "Fairleigh Dickinson Knights",
+          "away": "Lafayette Leopards",
+          "markets": {
+            "h2h": [
+              {
+                "name": "Fairleigh Dickinson Knights",
+                "point": null,
+                "price": 2,
+                "book": "DraftKings"
+              },
+              {
+                "name": "Lafayette Leopards",
+                "point": null,
+                "price": 1.87,
+                "book": "BetOnline.ag"
+              }
+            ],
+            "spreads": [
+              {
+                "name": "Fairleigh Dickinson Knights",
+                "point": 1.5,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Lafayette Leopards",
+                "point": -1.5,
+                "price": 2,
+                "book": "DraftKings"
+              },
+              {
+                "name": "Fairleigh Dickinson Knights",
+                "point": 3.5,
+                "price": 1.65,
+                "book": "Coral"
+              },
+              {
+                "name": "Lafayette Leopards",
+                "point": -3.5,
                 "price": 2.1,
+                "book": "Coral"
+              },
+              {
+                "name": "Fairleigh Dickinson Knights",
+                "point": 1,
+                "price": 1.91,
+                "book": "Everygame"
+              },
+              {
+                "name": "Lafayette Leopards",
+                "point": -1,
+                "price": 1.91,
+                "book": "Everygame"
+              }
+            ],
+            "totals": [
+              {
+                "name": "Over",
+                "point": 138,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Under",
+                "point": 138,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Over",
+                "point": 136.5,
+                "price": 1.7,
+                "book": "Coral"
+              },
+              {
+                "name": "Under",
+                "point": 136.5,
+                "price": 2,
+                "book": "Coral"
+              },
+              {
+                "name": "Over",
+                "point": 138.5,
+                "price": 1.95,
+                "book": "BetMGM"
+              },
+              {
+                "name": "Under",
+                "point": 138.5,
+                "price": 1.91,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Over",
+                "point": 137.5,
+                "price": 1.92,
+                "book": "GTbets"
+              },
+              {
+                "name": "Under",
+                "point": 137.5,
+                "price": 1.95,
+                "book": "DraftKings"
+              }
+            ]
+          }
+        },
+        {
+          "id": "b4169104373ed0ec542ef06fa6d89feb",
+          "league": "NCAAB",
+          "commence": "2026-12-05T00:00:00Z",
+          "home": "High Point Panthers",
+          "away": "Wagner Seahawks",
+          "markets": {
+            "h2h": [
+              {
+                "name": "High Point Panthers",
+                "point": null,
+                "price": 1.01,
+                "book": "GTbets"
+              },
+              {
+                "name": "Wagner Seahawks",
+                "point": null,
+                "price": 41,
+                "book": "1xBet"
+              }
+            ],
+            "spreads": [
+              {
+                "name": "High Point Panthers",
+                "point": -26.5,
+                "price": 1.99,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Wagner Seahawks",
+                "point": 26.5,
+                "price": 1.98,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "High Point Panthers",
+                "point": -23.5,
+                "price": 1.57,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Wagner Seahawks",
+                "point": 23.5,
+                "price": 2.25,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "High Point Panthers",
+                "point": -27.5,
+                "price": 1.95,
+                "book": "Casumo"
+              },
+              {
+                "name": "Wagner Seahawks",
+                "point": 27.5,
+                "price": 1.91,
+                "book": "FanDuel"
+              },
+              {
+                "name": "High Point Panthers",
+                "point": -27,
+                "price": 1.95,
+                "book": "Bovada"
+              },
+              {
+                "name": "Wagner Seahawks",
+                "point": 27,
+                "price": 1.91,
+                "book": "Everygame"
+              }
+            ],
+            "totals": [
+              {
+                "name": "Over",
+                "point": 138,
+                "price": 1.97,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Under",
+                "point": 138,
+                "price": 1.88,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Over",
+                "point": 135.5,
+                "price": 1.65,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Under",
+                "point": 135.5,
+                "price": 2.1,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Over",
+                "point": 138.5,
+                "price": 1.95,
+                "book": "BetMGM"
+              },
+              {
+                "name": "Under",
+                "point": 138.5,
+                "price": 1.95,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Over",
+                "point": 137.5,
+                "price": 1.88,
+                "book": "LiveScore Bet"
+              },
+              {
+                "name": "Under",
+                "point": 137.5,
+                "price": 1.95,
+                "book": "LiveScore Bet"
+              },
+              {
+                "name": "Over",
+                "point": 139,
+                "price": 1.96,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Under",
+                "point": 139,
+                "price": 1.85,
+                "book": "Pinnacle"
+              }
+            ]
+          }
+        },
+        {
+          "id": "602ed7870d5f48de2f5a1a8d46b4c6af",
+          "league": "NCAAB",
+          "commence": "2026-12-05T00:00:00Z",
+          "home": "Illinois Fighting Illini",
+          "away": "UConn Huskies",
+          "markets": {
+            "h2h": [
+              {
+                "name": "Illinois Fighting Illini",
+                "point": null,
+                "price": 1.52,
+                "book": "FanDuel"
+              },
+              {
+                "name": "UConn Huskies",
+                "point": null,
+                "price": 2.82,
+                "book": "Betfair"
+              }
+            ],
+            "spreads": [
+              {
+                "name": "Illinois Fighting Illini",
+                "point": -4.5,
+                "price": 1.95,
+                "book": "Bovada"
+              },
+              {
+                "name": "UConn Huskies",
+                "point": 4.5,
+                "price": 1.94,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Illinois Fighting Illini",
+                "point": -1.5,
+                "price": 1.53,
+                "book": "Coral"
+              },
+              {
+                "name": "UConn Huskies",
+                "point": 1.5,
+                "price": 2.3,
+                "book": "Coral"
+              },
+              {
+                "name": "Illinois Fighting Illini",
+                "point": -4,
+                "price": 1.85,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "UConn Huskies",
+                "point": 4,
+                "price": 2,
+                "book": "Pinnacle"
+              }
+            ],
+            "totals": [
+              {
+                "name": "Over",
+                "point": 163.5,
+                "price": 1.92,
+                "book": "GTbets"
+              },
+              {
+                "name": "Under",
+                "point": 163.5,
+                "price": 1.93,
+                "book": "DraftKings"
+              },
+              {
+                "name": "Over",
+                "point": 164,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Under",
+                "point": 164,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Over",
+                "point": 166.5,
+                "price": 2.1,
+                "book": "Coral"
+              },
+              {
+                "name": "Under",
+                "point": 166.5,
+                "price": 1.65,
+                "book": "Coral"
+              },
+              {
+                "name": "Over",
+                "point": 163,
+                "price": 1.91,
+                "book": "Bovada"
+              },
+              {
+                "name": "Under",
+                "point": 163,
+                "price": 1.93,
+                "book": "Pinnacle"
+              }
+            ]
+          }
+        },
+        {
+          "id": "64f935c7dacdb74d6f2a1129e7b5310e",
+          "league": "NCAAB",
+          "commence": "2026-12-05T00:00:00Z",
+          "home": "Iona Gaels",
+          "away": "Quinnipiac Bobcats",
+          "markets": {
+            "h2h": [
+              {
+                "name": "Iona Gaels",
+                "point": null,
+                "price": 1.62,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Quinnipiac Bobcats",
+                "point": null,
+                "price": 2.55,
+                "book": "Everygame"
+              }
+            ],
+            "spreads": [
+              {
+                "name": "Iona Gaels",
+                "point": -4,
+                "price": 1.99,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Quinnipiac Bobcats",
+                "point": 4,
+                "price": 1.9,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Iona Gaels",
+                "point": -3.5,
+                "price": 1.94,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Quinnipiac Bobcats",
+                "point": 3.5,
+                "price": 1.95,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Iona Gaels",
+                "point": -7.5,
+                "price": 2.5,
+                "book": "Coral"
+              },
+              {
+                "name": "Quinnipiac Bobcats",
+                "point": 7.5,
+                "price": 1.44,
+                "book": "Coral"
+              },
+              {
+                "name": "Iona Gaels",
+                "point": -2.5,
+                "price": 1.7,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Quinnipiac Bobcats",
+                "point": 2.5,
+                "price": 2,
+                "book": "Ladbrokes"
+              }
+            ],
+            "totals": [
+              {
+                "name": "Over",
+                "point": 133,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Under",
+                "point": 133,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Over",
+                "point": 132.5,
+                "price": 1.91,
+                "book": "Everygame"
+              },
+              {
+                "name": "Under",
+                "point": 132.5,
+                "price": 1.95,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Over",
+                "point": 133.5,
+                "price": 1.94,
+                "book": "LiveScore Bet"
+              },
+              {
+                "name": "Under",
+                "point": 133.5,
+                "price": 1.92,
+                "book": "GTbets"
+              },
+              {
+                "name": "Over",
+                "point": 135.5,
+                "price": 2.1,
+                "book": "Coral"
+              },
+              {
+                "name": "Under",
+                "point": 135.5,
+                "price": 1.65,
+                "book": "Coral"
+              }
+            ]
+          }
+        },
+        {
+          "id": "9af19762d8ba8abd4f060915e666b3c8",
+          "league": "NCAAB",
+          "commence": "2026-12-05T00:00:00Z",
+          "home": "Seton Hall Pirates",
+          "away": "Kansas St Wildcats",
+          "markets": {
+            "h2h": [
+              {
+                "name": "Kansas St Wildcats",
+                "point": null,
+                "price": 3.9,
+                "book": "Everygame"
+              },
+              {
+                "name": "Seton Hall Pirates",
+                "point": null,
+                "price": 1.35,
                 "book": "FanDuel"
               }
             ],
             "spreads": [
               {
-                "name": "Princeton Tigers",
-                "point": -2,
+                "name": "Kansas St Wildcats",
+                "point": 6.5,
+                "price": 1.95,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Seton Hall Pirates",
+                "point": -6.5,
+                "price": 1.87,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Kansas St Wildcats",
+                "point": 7.5,
                 "price": 1.94,
                 "book": "LowVig.ag"
               },
               {
-                "name": "Vermont Catamounts",
+                "name": "Seton Hall Pirates",
+                "point": -7.5,
+                "price": 1.96,
+                "book": "Unibet (SE)"
+              },
+              {
+                "name": "Kansas St Wildcats",
+                "point": 4.5,
+                "price": 2.3,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Seton Hall Pirates",
+                "point": -4.5,
+                "price": 1.53,
+                "book": "Ladbrokes"
+              }
+            ],
+            "totals": [
+              {
+                "name": "Over",
+                "point": 145.5,
+                "price": 1.95,
+                "book": "BetMGM"
+              },
+              {
+                "name": "Under",
+                "point": 145.5,
+                "price": 1.92,
+                "book": "GTbets"
+              },
+              {
+                "name": "Over",
+                "point": 145,
+                "price": 1.95,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Under",
+                "point": 145,
+                "price": 1.91,
+                "book": "Everygame"
+              },
+              {
+                "name": "Over",
+                "point": 148.5,
+                "price": 2.15,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Under",
+                "point": 148.5,
+                "price": 1.6,
+                "book": "Ladbrokes"
+              }
+            ]
+          }
+        },
+        {
+          "id": "1b43b5a4c1db07c2d49bdc90f9b247aa",
+          "league": "NCAAB",
+          "commence": "2026-12-05T00:00:00Z",
+          "home": "Marist Red Foxes",
+          "away": "Sacred Heart Pioneers",
+          "markets": {
+            "h2h": [
+              {
+                "name": "Marist Red Foxes",
+                "point": null,
+                "price": 1.77,
+                "book": "Bovada"
+              },
+              {
+                "name": "Sacred Heart Pioneers",
+                "point": null,
+                "price": 2.2,
+                "book": "888sport"
+              }
+            ],
+            "spreads": [
+              {
+                "name": "Marist Red Foxes",
+                "point": -2.5,
+                "price": 1.97,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Sacred Heart Pioneers",
+                "point": 2.5,
+                "price": 1.92,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Marist Red Foxes",
+                "point": 1.5,
+                "price": 1.57,
+                "book": "Coral"
+              },
+              {
+                "name": "Sacred Heart Pioneers",
+                "point": -1.5,
+                "price": 2.25,
+                "book": "Coral"
+              },
+              {
+                "name": "Marist Red Foxes",
+                "point": -1.5,
+                "price": 1.87,
+                "book": "Unibet (NL)"
+              },
+              {
+                "name": "Sacred Heart Pioneers",
+                "point": 1.5,
+                "price": 1.93,
+                "book": "Unibet (NL)"
+              },
+              {
+                "name": "Marist Red Foxes",
+                "point": -2,
+                "price": 1.91,
+                "book": "Bovada"
+              },
+              {
+                "name": "Sacred Heart Pioneers",
                 "point": 2,
                 "price": 1.94,
+                "book": "Pinnacle"
+              }
+            ],
+            "totals": [
+              {
+                "name": "Over",
+                "point": 142.5,
+                "price": 1.93,
                 "book": "LowVig.ag"
               },
               {
-                "name": "Princeton Tigers",
-                "point": -1.5,
-                "price": 1.96,
-                "book": "LiveScore Bet"
+                "name": "Under",
+                "point": 142.5,
+                "price": 1.93,
+                "book": "LowVig.ag"
               },
               {
-                "name": "Vermont Catamounts",
-                "point": 1.5,
+                "name": "Over",
+                "point": 140.5,
+                "price": 1.7,
+                "book": "Coral"
+              },
+              {
+                "name": "Under",
+                "point": 140.5,
                 "price": 2,
-                "book": "888sport"
+                "book": "Coral"
               },
               {
-                "name": "Princeton Tigers",
+                "name": "Over",
+                "point": 142,
+                "price": 1.91,
+                "book": "Bovada"
+              },
+              {
+                "name": "Under",
+                "point": 142,
+                "price": 1.93,
+                "book": "Pinnacle"
+              }
+            ]
+          }
+        },
+        {
+          "id": "9b55265ef1aab154902b33d2a926ac50",
+          "league": "NCAAB",
+          "commence": "2026-12-05T00:00:00Z",
+          "home": "Siena Saints",
+          "away": "Merrimack Warriors",
+          "markets": {
+            "h2h": [
+              {
+                "name": "Merrimack Warriors",
+                "point": null,
+                "price": 2.72,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Siena Saints",
+                "point": null,
+                "price": 1.53,
+                "book": "BetOnline.ag"
+              }
+            ],
+            "spreads": [
+              {
+                "name": "Merrimack Warriors",
+                "point": 4,
+                "price": 2.02,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Siena Saints",
+                "point": -4,
+                "price": 1.88,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Merrimack Warriors",
+                "point": 4.5,
+                "price": 1.95,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Siena Saints",
+                "point": -4.5,
+                "price": 1.93,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Merrimack Warriors",
+                "point": 2.5,
+                "price": 2.15,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Siena Saints",
                 "point": -2.5,
+                "price": 1.6,
+                "book": "Ladbrokes"
+              }
+            ],
+            "totals": [
+              {
+                "name": "Over",
+                "point": 152,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Under",
+                "point": 152,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Over",
+                "point": 152.5,
+                "price": 1.91,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Under",
+                "point": 152.5,
+                "price": 1.91,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Over",
+                "point": 151.5,
+                "price": 1.91,
+                "book": "BetUS"
+              },
+              {
+                "name": "Under",
+                "point": 151.5,
+                "price": 1.95,
+                "book": "BetMGM"
+              },
+              {
+                "name": "Over",
+                "point": 154.5,
+                "price": 2.1,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Under",
+                "point": 154.5,
+                "price": 1.65,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Over",
+                "point": 150.5,
+                "price": 1.83,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Under",
+                "point": 150.5,
+                "price": 2,
+                "book": "Pinnacle"
+              }
+            ]
+          }
+        },
+        {
+          "id": "9f2d79c5d1c17ae854971db6bd3ca2d3",
+          "league": "NCAAB",
+          "commence": "2026-12-05T01:00:00Z",
+          "home": "North Texas Mean Green",
+          "away": "Bradley Braves",
+          "markets": {
+            "h2h": [
+              {
+                "name": "Bradley Braves",
+                "point": null,
+                "price": 4.35,
+                "book": "BetAnything"
+              },
+              {
+                "name": "North Texas Mean Green",
+                "point": null,
+                "price": 1.28,
+                "book": "FanDuel"
+              }
+            ],
+            "spreads": [
+              {
+                "name": "Bradley Braves",
+                "point": 9,
+                "price": 1.9,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "North Texas Mean Green",
+                "point": -9,
+                "price": 1.99,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Bradley Braves",
+                "point": 8.5,
+                "price": 1.93,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "North Texas Mean Green",
+                "point": -8.5,
+                "price": 1.93,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Bradley Braves",
+                "point": 6.5,
+                "price": 2.15,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "North Texas Mean Green",
+                "point": -6.5,
+                "price": 1.6,
+                "book": "Ladbrokes"
+              }
+            ],
+            "totals": [
+              {
+                "name": "Over",
+                "point": 131.5,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Under",
+                "point": 131.5,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Over",
+                "point": 134.5,
+                "price": 2.15,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Under",
+                "point": 134.5,
+                "price": 1.6,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Over",
+                "point": 132,
+                "price": 1.92,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Under",
+                "point": 132,
+                "price": 1.91,
+                "book": "Bovada"
+              }
+            ]
+          }
+        },
+        {
+          "id": "287c466528574545ebc2b79fe5f4fbf3",
+          "league": "NCAAB",
+          "commence": "2026-12-05T01:00:00Z",
+          "home": "Rice Owls",
+          "away": "Sam Houston St Bearkats",
+          "markets": {
+            "h2h": [
+              {
+                "name": "Rice Owls",
+                "point": null,
+                "price": 2,
+                "book": "Paddy Power"
+              },
+              {
+                "name": "Sam Houston St Bearkats",
+                "point": null,
+                "price": 1.94,
+                "book": "Pinnacle"
+              }
+            ],
+            "spreads": [
+              {
+                "name": "Rice Owls",
+                "point": 1,
+                "price": 1.95,
+                "book": "BetUS"
+              },
+              {
+                "name": "Sam Houston St Bearkats",
+                "point": -1,
+                "price": 1.94,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Rice Owls",
+                "point": 1.5,
+                "price": 1.88,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Sam Houston St Bearkats",
+                "point": -1.5,
+                "price": 2.05,
+                "book": "DraftKings"
+              },
+              {
+                "name": "Rice Owls",
+                "point": -3.5,
+                "price": 2.25,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Sam Houston St Bearkats",
+                "point": 3.5,
+                "price": 1.57,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Rice Owls",
+                "point": -1,
+                "price": 1.96,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Sam Houston St Bearkats",
+                "point": 1,
+                "price": 1.89,
+                "book": "Pinnacle"
+              }
+            ],
+            "totals": [
+              {
+                "name": "Over",
+                "point": 156,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Under",
+                "point": 156,
+                "price": 1.93,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Over",
+                "point": 155.5,
+                "price": 1.89,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Under",
+                "point": 155.5,
+                "price": 1.95,
+                "book": "BetMGM"
+              },
+              {
+                "name": "Over",
+                "point": 156.5,
+                "price": 1.95,
+                "book": "DraftKings"
+              },
+              {
+                "name": "Under",
+                "point": 156.5,
+                "price": 1.91,
+                "book": "Bovada"
+              },
+              {
+                "name": "Over",
+                "point": 154.5,
+                "price": 1.73,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Under",
+                "point": 154.5,
+                "price": 1.95,
+                "book": "Ladbrokes"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cf0ad309bff130142a1c1e7d336999e2",
+          "league": "NCAAB",
+          "commence": "2026-12-05T01:30:00Z",
+          "home": "Norfolk St Spartans",
+          "away": "Florida A&M Rattlers",
+          "markets": {
+            "h2h": [
+              {
+                "name": "Florida A&M Rattlers",
+                "point": null,
+                "price": 3.7,
+                "book": "Everygame"
+              },
+              {
+                "name": "Norfolk St Spartans",
+                "point": null,
+                "price": 1.34,
+                "book": "BetOnline.ag"
+              }
+            ],
+            "spreads": [
+              {
+                "name": "Florida A&M Rattlers",
+                "point": 7,
+                "price": 1.94,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Norfolk St Spartans",
+                "point": -7,
+                "price": 1.96,
+                "book": "Pinnacle"
+              },
+              {
+                "name": "Florida A&M Rattlers",
+                "point": 10.5,
+                "price": 1.5,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Norfolk St Spartans",
+                "point": -10.5,
+                "price": 2.37,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Florida A&M Rattlers",
+                "point": 7.5,
+                "price": 1.92,
+                "book": "Unibet (NL)"
+              },
+              {
+                "name": "Norfolk St Spartans",
+                "point": -7.5,
+                "price": 1.96,
+                "book": "GTbets"
+              },
+              {
+                "name": "Florida A&M Rattlers",
+                "point": 6.5,
                 "price": 2,
                 "book": "1xBet"
               },
               {
-                "name": "Vermont Catamounts",
-                "point": 2.5,
+                "name": "Norfolk St Spartans",
+                "point": -6.5,
                 "price": 1.83,
                 "book": "FanDuel"
               }
@@ -2150,2073 +2927,477 @@
             "totals": [
               {
                 "name": "Over",
-                "point": 137.5,
+                "point": 135.5,
+                "price": 1.88,
+                "book": "LowVig.ag"
+              },
+              {
+                "name": "Under",
+                "point": 135.5,
                 "price": 1.97,
                 "book": "LowVig.ag"
               },
               {
-                "name": "Under",
-                "point": 137.5,
-                "price": 1.91,
-                "book": "FanDuel"
-              },
-              {
                 "name": "Over",
                 "point": 136.5,
-                "price": 1.8,
-                "book": "888sport"
+                "price": 1.95,
+                "book": "BetMGM"
               },
               {
                 "name": "Under",
                 "point": 136.5,
-                "price": 1.91,
-                "book": "888sport"
+                "price": 1.95,
+                "book": "FanDuel"
               }
             ]
           }
         },
         {
-          "id": "b9e81b09a9030c0fac9f9293d9a3077d",
+          "id": "d1c0ca9a5a1ccc50b9529a5b15c2c630",
           "league": "NCAAB",
-          "commence": "2026-12-04T00:00:00Z",
-          "home": "Le Moyne Dolphins",
-          "away": "Binghamton Bearcats",
+          "commence": "2026-12-05T03:00:00Z",
+          "home": "Loyola Marymount Lions",
+          "away": "Hawai'i Rainbow Warriors",
           "markets": {
             "h2h": [
               {
-                "name": "Binghamton Bearcats",
+                "name": "Hawai'i Rainbow Warriors",
                 "point": null,
-                "price": 2.1,
-                "book": "DraftKings"
+                "price": 2.35,
+                "book": "Everygame"
               },
               {
-                "name": "Le Moyne Dolphins",
+                "name": "Loyola Marymount Lions",
                 "point": null,
-                "price": 1.82,
-                "book": "FanDuel"
+                "price": 1.69,
+                "book": "Bovada"
               }
             ],
             "spreads": [
               {
-                "name": "Binghamton Bearcats",
-                "point": 1.5,
-                "price": 1.94,
+                "name": "Hawai'i Rainbow Warriors",
+                "point": 3.5,
+                "price": 1.9,
                 "book": "LowVig.ag"
               },
               {
-                "name": "Le Moyne Dolphins",
-                "point": -1.5,
-                "price": 1.94,
-                "book": "LowVig.ag"
+                "name": "Loyola Marymount Lions",
+                "point": -3.5,
+                "price": 2.02,
+                "book": "Pinnacle"
               },
               {
-                "name": "Binghamton Bearcats",
+                "name": "Hawai'i Rainbow Warriors",
                 "point": 2.5,
-                "price": 1.73,
-                "book": "888sport"
-              },
-              {
-                "name": "Le Moyne Dolphins",
-                "point": -2.5,
                 "price": 2,
-                "book": "888sport"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 144,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Under",
-                "point": 144,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Over",
-                "point": 144.5,
-                "price": 1.96,
-                "book": "DraftKings"
-              },
-              {
-                "name": "Under",
-                "point": 144.5,
-                "price": 1.91,
-                "book": "FanDuel"
-              },
-              {
-                "name": "Over",
-                "point": 143.5,
-                "price": 1.87,
-                "book": "Bovada"
-              },
-              {
-                "name": "Under",
-                "point": 143.5,
-                "price": 1.95,
-                "book": "Bovada"
-              }
-            ]
-          }
-        },
-        {
-          "id": "9ca100f820a86c279af434d60235d4a4",
-          "league": "NCAAB",
-          "commence": "2026-12-04T00:00:00Z",
-          "home": "VCU Rams",
-          "away": "Coppin St Eagles",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Coppin St Eagles",
-                "point": null,
-                "price": 101,
-                "book": "Paddy Power"
-              },
-              {
-                "name": "VCU Rams",
-                "point": null,
-                "price": 1,
-                "book": "888sport"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Coppin St Eagles",
-                "point": 31,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "VCU Rams",
-                "point": -31,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Coppin St Eagles",
-                "point": 31.5,
-                "price": 1.92,
-                "book": "Virgin Bet"
-              },
-              {
-                "name": "VCU Rams",
-                "point": -31.5,
-                "price": 1.96,
-                "book": "GTbets"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 138.5,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Under",
-                "point": 138.5,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              }
-            ]
-          }
-        },
-        {
-          "id": "0469ce9d4fa1c43e1fa013744e045631",
-          "league": "NCAAB",
-          "commence": "2026-12-04T00:00:00Z",
-          "home": "Elon Phoenix",
-          "away": "James Madison Dukes",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Elon Phoenix",
-                "point": null,
-                "price": 2.3,
-                "book": "BetOnline.ag"
-              },
-              {
-                "name": "James Madison Dukes",
-                "point": null,
-                "price": 1.74,
-                "book": "DraftKings"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Elon Phoenix",
-                "point": 3,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "James Madison Dukes",
-                "point": -3,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Elon Phoenix",
-                "point": 2.5,
-                "price": 1.95,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "James Madison Dukes",
-                "point": -2.5,
-                "price": 1.96,
-                "book": "LiveScore Bet"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 148,
-                "price": 1.88,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Under",
-                "point": 148,
-                "price": 2,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Over",
-                "point": 148.5,
-                "price": 1.95,
-                "book": "Bovada"
-              },
-              {
-                "name": "Under",
-                "point": 148.5,
-                "price": 1.92,
-                "book": "GTbets"
-              },
-              {
-                "name": "Over",
-                "point": 146.5,
-                "price": 1.78,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Under",
-                "point": 146.5,
-                "price": 2.04,
-                "book": "LiveScore Bet"
-              }
-            ]
-          }
-        },
-        {
-          "id": "3662a84a4a0b05f880b9d683c3b6d81d",
-          "league": "NCAAB",
-          "commence": "2026-12-04T00:00:00Z",
-          "home": "North Florida Ospreys",
-          "away": "South Dakota Coyotes",
-          "markets": {
-            "h2h": [
-              {
-                "name": "North Florida Ospreys",
-                "point": null,
-                "price": 1.77,
-                "book": "BetMGM"
-              },
-              {
-                "name": "South Dakota Coyotes",
-                "point": null,
-                "price": 2.15,
-                "book": "BoyleSports"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "North Florida Ospreys",
-                "point": -1,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "South Dakota Coyotes",
-                "point": 1,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "North Florida Ospreys",
-                "point": -1.5,
-                "price": 1.96,
-                "book": "GTbets"
-              },
-              {
-                "name": "South Dakota Coyotes",
-                "point": 1.5,
-                "price": 1.91,
-                "book": "BetMGM"
-              },
-              {
-                "name": "North Florida Ospreys",
-                "point": -2.5,
-                "price": 1.95,
-                "book": "FanDuel"
-              },
-              {
-                "name": "South Dakota Coyotes",
-                "point": 2.5,
-                "price": 1.91,
-                "book": "Bovada"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 163,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Under",
-                "point": 163,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Over",
-                "point": 162.5,
-                "price": 1.91,
-                "book": "DraftKings"
-              },
-              {
-                "name": "Under",
-                "point": 162.5,
-                "price": 1.95,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Over",
-                "point": 163.5,
-                "price": 1.95,
-                "book": "Bovada"
-              },
-              {
-                "name": "Under",
-                "point": 163.5,
-                "price": 1.92,
-                "book": "GTbets"
-              }
-            ]
-          }
-        },
-        {
-          "id": "1da39d7e24c1d975b058e9c6517b9acb",
-          "league": "NCAAB",
-          "commence": "2026-12-04T00:30:00Z",
-          "home": "Green Bay Phoenix",
-          "away": "Northern Illinois Huskies",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Green Bay Phoenix",
-                "point": null,
-                "price": 1.81,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Northern Illinois Huskies",
-                "point": null,
-                "price": 2.12,
-                "book": "FanDuel"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Green Bay Phoenix",
-                "point": -2,
-                "price": 1.98,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Northern Illinois Huskies",
-                "point": 2,
-                "price": 1.91,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Green Bay Phoenix",
-                "point": -2.5,
-                "price": 2,
-                "book": "888sport"
-              },
-              {
-                "name": "Northern Illinois Huskies",
-                "point": 2.5,
-                "price": 1.87,
-                "book": "FanDuel"
-              },
-              {
-                "name": "Green Bay Phoenix",
-                "point": -1.5,
-                "price": 1.88,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Northern Illinois Huskies",
-                "point": 1.5,
-                "price": 1.95,
-                "book": "DraftKings"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 141.5,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Under",
-                "point": 141.5,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Over",
-                "point": 140.5,
-                "price": 1.82,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Under",
-                "point": 140.5,
-                "price": 1.98,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Over",
-                "point": 141,
-                "price": 1.87,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Under",
-                "point": 141,
-                "price": 1.95,
-                "book": "Pinnacle"
-              }
-            ]
-          }
-        },
-        {
-          "id": "0d94905509f29660a9414b272d0c3dea",
-          "league": "NCAAB",
-          "commence": "2026-12-04T01:00:00Z",
-          "home": "Arkansas St Red Wolves",
-          "away": "Missouri St Bears",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Arkansas St Red Wolves",
-                "point": null,
-                "price": 1.2,
                 "book": "1xBet"
               },
               {
-                "name": "Missouri St Bears",
-                "point": null,
-                "price": 5.3,
-                "book": "FanDuel"
-              }
-            ],
-            "spreads": [
+                "name": "Loyola Marymount Lions",
+                "point": -2.5,
+                "price": 1.89,
+                "book": "Unibet (SE)"
+              },
               {
-                "name": "Arkansas St Red Wolves",
-                "point": -10.5,
+                "name": "Hawai'i Rainbow Warriors",
+                "point": 3,
+                "price": 1.92,
+                "book": "GTbets"
+              },
+              {
+                "name": "Loyola Marymount Lions",
+                "point": -3,
                 "price": 1.95,
-                "book": "Bovada"
+                "book": "BetUS"
               },
               {
-                "name": "Missouri St Bears",
-                "point": 10.5,
-                "price": 1.99,
-                "book": "LowVig.ag"
+                "name": "Hawai'i Rainbow Warriors",
+                "point": 1.5,
+                "price": 2,
+                "book": "Ladbrokes"
               },
               {
-                "name": "Arkansas St Red Wolves",
-                "point": -9.5,
-                "price": 1.8,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Missouri St Bears",
-                "point": 9.5,
-                "price": 2.02,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Arkansas St Red Wolves",
-                "point": -10,
-                "price": 1.86,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Missouri St Bears",
-                "point": 10,
-                "price": 1.99,
-                "book": "Pinnacle"
+                "name": "Loyola Marymount Lions",
+                "point": -1.5,
+                "price": 1.7,
+                "book": "Ladbrokes"
               }
             ],
             "totals": [
               {
                 "name": "Over",
-                "point": 160,
-                "price": 1.93,
+                "point": 144,
+                "price": 1.9,
                 "book": "LowVig.ag"
               },
               {
                 "name": "Under",
-                "point": 160,
-                "price": 1.93,
+                "point": 144,
+                "price": 1.95,
                 "book": "LowVig.ag"
               },
               {
                 "name": "Over",
-                "point": 159.5,
+                "point": 144.5,
                 "price": 1.92,
                 "book": "GTbets"
               },
               {
                 "name": "Under",
-                "point": 159.5,
-                "price": 1.93,
-                "book": "DraftKings"
+                "point": 144.5,
+                "price": 1.94,
+                "book": "LiveScore Bet"
               },
               {
                 "name": "Over",
-                "point": 158.5,
+                "point": 141.5,
+                "price": 1.6,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Under",
+                "point": 141.5,
+                "price": 2.15,
+                "book": "Ladbrokes"
+              },
+              {
+                "name": "Over",
+                "point": 145,
+                "price": 1.91,
+                "book": "Bovada"
+              },
+              {
+                "name": "Under",
+                "point": 145,
+                "price": 1.93,
+                "book": "Pinnacle"
+              }
+            ]
+          }
+        },
+        {
+          "id": "7fa24002bf6357a0409a54840fbf19dd",
+          "league": "NCAAB",
+          "commence": "2026-12-05T17:00:00Z",
+          "home": "St. John's Red Storm",
+          "away": "Arizona Wildcats",
+          "markets": {
+            "h2h": [
+              {
+                "name": "Arizona Wildcats",
+                "point": null,
+                "price": 2.38,
+                "book": "LiveScore Bet"
+              },
+              {
+                "name": "St. John's Red Storm",
+                "point": null,
+                "price": 1.71,
+                "book": "FanDuel"
+              }
+            ],
+            "spreads": [
+              {
+                "name": "Arizona Wildcats",
+                "point": 2.5,
+                "price": 1.97,
+                "book": "DraftKings"
+              },
+              {
+                "name": "St. John's Red Storm",
+                "point": -2.5,
+                "price": 1.91,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Arizona Wildcats",
+                "point": 3.5,
                 "price": 1.89,
                 "book": "LiveScore Bet"
               },
               {
-                "name": "Under",
-                "point": 158.5,
-                "price": 1.92,
-                "book": "LiveScore Bet"
-              }
-            ]
-          }
-        },
-        {
-          "id": "b5266f575ce562f92506f4c093ecb49f",
-          "league": "NCAAB",
-          "commence": "2026-12-04T01:00:00Z",
-          "home": "Howard Bison",
-          "away": "Grambling St Tigers",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Grambling St Tigers",
-                "point": null,
-                "price": 4.6,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Howard Bison",
-                "point": null,
-                "price": 1.22,
-                "book": "DraftKings"
+                "name": "St. John's Red Storm",
+                "point": -3.5,
+                "price": 1.95,
+                "book": "Bovada"
               }
             ],
-            "spreads": [
+            "totals": [
               {
-                "name": "Grambling St Tigers",
-                "point": 10,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Howard Bison",
-                "point": -10,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Grambling St Tigers",
-                "point": 9.5,
-                "price": 1.95,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Howard Bison",
-                "point": -9.5,
+                "name": "Over",
+                "point": 166.5,
                 "price": 1.92,
                 "book": "GTbets"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 144,
-                "price": 1.88,
-                "book": "LowVig.ag"
               },
               {
                 "name": "Under",
-                "point": 144,
-                "price": 1.97,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Over",
-                "point": 144.5,
-                "price": 1.88,
-                "book": "DraftKings"
-              },
-              {
-                "name": "Under",
-                "point": 144.5,
-                "price": 1.95,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Over",
-                "point": 145.5,
-                "price": 1.95,
-                "book": "Virgin Bet"
-              },
-              {
-                "name": "Under",
-                "point": 145.5,
-                "price": 1.95,
-                "book": "FanDuel"
-              }
-            ]
-          }
-        },
-        {
-          "id": "480582e9f9baea8b1243628ffd2dc426",
-          "league": "NCAAB",
-          "commence": "2026-12-04T01:00:00Z",
-          "home": "N Colorado Bears",
-          "away": "Idaho Vandals",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Idaho Vandals",
-                "point": null,
-                "price": 2,
-                "book": "888sport"
-              },
-              {
-                "name": "N Colorado Bears",
-                "point": null,
-                "price": 2,
-                "book": "BetMGM"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Idaho Vandals",
-                "point": 0,
-                "price": 1.91,
-                "book": "BetAnything"
-              },
-              {
-                "name": "N Colorado Bears",
-                "point": 0,
-                "price": 1.99,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Idaho Vandals",
-                "point": 1.5,
-                "price": 1.85,
-                "book": "888sport"
-              },
-              {
-                "name": "N Colorado Bears",
-                "point": -1.5,
-                "price": 2,
-                "book": "FanDuel"
-              },
-              {
-                "name": "Idaho Vandals",
-                "point": -1.5,
-                "price": 2.1,
-                "book": "Bovada"
-              },
-              {
-                "name": "N Colorado Bears",
-                "point": 1.5,
-                "price": 1.91,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Idaho Vandals",
-                "point": 1,
-                "price": 1.91,
-                "book": "MyBookie.ag"
-              },
-              {
-                "name": "N Colorado Bears",
-                "point": -1,
-                "price": 1.91,
-                "book": "MyBookie.ag"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 149.5,
-                "price": 1.95,
-                "book": "Bovada"
-              },
-              {
-                "name": "Under",
-                "point": 149.5,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Over",
-                "point": 148.5,
-                "price": 1.91,
-                "book": "FanDuel"
-              },
-              {
-                "name": "Under",
-                "point": 148.5,
-                "price": 1.95,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Over",
-                "point": 149,
-                "price": 1.91,
-                "book": "MyBookie.ag"
-              },
-              {
-                "name": "Under",
-                "point": 149,
-                "price": 1.91,
-                "book": "MyBookie.ag"
-              }
-            ]
-          }
-        },
-        {
-          "id": "82cce98545aaab9a51634895ec0b346d",
-          "league": "NCAAB",
-          "commence": "2026-12-04T01:00:00Z",
-          "home": "Milwaukee Panthers",
-          "away": "Wright St Raiders",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Milwaukee Panthers",
-                "point": null,
-                "price": 2.6,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Wright St Raiders",
-                "point": null,
-                "price": 1.59,
-                "book": "BetOnline.ag"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Milwaukee Panthers",
-                "point": 3.5,
-                "price": 2,
-                "book": "888sport"
-              },
-              {
-                "name": "Wright St Raiders",
-                "point": -3.5,
-                "price": 1.91,
-                "book": "BetAnything"
-              },
-              {
-                "name": "Milwaukee Panthers",
-                "point": 4.5,
-                "price": 1.82,
-                "book": "Unibet (SE)"
-              },
-              {
-                "name": "Wright St Raiders",
-                "point": -4.5,
-                "price": 1.98,
-                "book": "Virgin Bet"
-              },
-              {
-                "name": "Milwaukee Panthers",
-                "point": 4,
+                "point": 166.5,
                 "price": 1.94,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Wright St Raiders",
-                "point": -4,
-                "price": 1.91,
-                "book": "Pinnacle"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 148.5,
-                "price": 1.95,
-                "book": "Bovada"
-              },
-              {
-                "name": "Under",
-                "point": 148.5,
-                "price": 1.93,
-                "book": "LowVig.ag"
+                "book": "LiveScore Bet"
               },
               {
                 "name": "Over",
-                "point": 149,
-                "price": 1.91,
-                "book": "BetUS"
-              },
-              {
-                "name": "Under",
-                "point": 149,
-                "price": 1.91,
-                "book": "BetUS"
-              },
-              {
-                "name": "Over",
-                "point": 148,
+                "point": 167.5,
                 "price": 1.88,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Under",
-                "point": 148,
-                "price": 1.93,
-                "book": "Pinnacle"
-              }
-            ]
-          }
-        },
-        {
-          "id": "e0e4f3acf2f23455ec41316417e46018",
-          "league": "NCAAB",
-          "commence": "2026-12-04T01:00:00Z",
-          "home": "Northern Arizona Lumberjacks",
-          "away": "Montana Grizzlies",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Montana Grizzlies",
-                "point": null,
-                "price": 2.15,
-                "book": "BetOnline.ag"
-              },
-              {
-                "name": "Northern Arizona Lumberjacks",
-                "point": null,
-                "price": 1.77,
-                "book": "Bovada"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Montana Grizzlies",
-                "point": 2,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Northern Arizona Lumberjacks",
-                "point": -2,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Montana Grizzlies",
-                "point": 2.5,
-                "price": 1.91,
-                "book": "MyBookie.ag"
-              },
-              {
-                "name": "Northern Arizona Lumberjacks",
-                "point": -2.5,
-                "price": 1.96,
-                "book": "DraftKings"
-              },
-              {
-                "name": "Montana Grizzlies",
-                "point": 1.5,
-                "price": 2,
                 "book": "1xBet"
               },
               {
-                "name": "Northern Arizona Lumberjacks",
-                "point": -1.5,
-                "price": 1.87,
-                "book": "BetRivers"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 139,
-                "price": 1.97,
-                "book": "LowVig.ag"
-              },
-              {
                 "name": "Under",
-                "point": 139,
-                "price": 1.88,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Over",
-                "point": 138.5,
-                "price": 1.92,
-                "book": "DraftKings"
-              },
-              {
-                "name": "Under",
-                "point": 138.5,
-                "price": 1.92,
-                "book": "GTbets"
-              },
-              {
-                "name": "Over",
-                "point": 137.5,
+                "point": 167.5,
                 "price": 1.82,
-                "book": "Nordic Bet"
-              },
-              {
-                "name": "Under",
-                "point": 137.5,
-                "price": 1.91,
-                "book": "888sport"
-              },
-              {
-                "name": "Over",
-                "point": 140.5,
-                "price": 2,
-                "book": "BetRivers"
-              },
-              {
-                "name": "Under",
-                "point": 140.5,
-                "price": 1.81,
-                "book": "BetRivers"
-              }
-            ]
-          }
-        },
-        {
-          "id": "c14dc8860e39223b7045b729d803006e",
-          "league": "NCAAB",
-          "commence": "2026-12-04T01:00:00Z",
-          "home": "Nicholls St Colonels",
-          "away": "UT Rio Grande Valley Vaqueros",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Nicholls St Colonels",
-                "point": null,
-                "price": 2.06,
-                "book": "LeoVegas (SE)"
-              },
-              {
-                "name": "UT Rio Grande Valley Vaqueros",
-                "point": null,
-                "price": 1.85,
-                "book": "BetMGM"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Nicholls St Colonels",
-                "point": 1.5,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "UT Rio Grande Valley Vaqueros",
-                "point": -1.5,
-                "price": 1.98,
-                "book": "BetMGM"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 140,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Under",
-                "point": 140,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Over",
-                "point": 140.5,
-                "price": 1.92,
-                "book": "GTbets"
-              },
-              {
-                "name": "Under",
-                "point": 140.5,
-                "price": 1.95,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Over",
-                "point": 141.5,
-                "price": 1.9,
-                "book": "Virgin Bet"
-              },
-              {
-                "name": "Under",
-                "point": 141.5,
-                "price": 1.9,
-                "book": "Virgin Bet"
-              }
-            ]
-          }
-        },
-        {
-          "id": "80ae13a61e00df7bfed432daae8d5806",
-          "league": "NCAAB",
-          "commence": "2026-12-04T01:00:00Z",
-          "home": "North Dakota St Bison",
-          "away": "UC Davis Aggies",
-          "markets": {
-            "h2h": [
-              {
-                "name": "North Dakota St Bison",
-                "point": null,
-                "price": 1.56,
-                "book": "Betway"
-              },
-              {
-                "name": "UC Davis Aggies",
-                "point": null,
-                "price": 2.65,
-                "book": "BetOnline.ag"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "North Dakota St Bison",
-                "point": -4.5,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "UC Davis Aggies",
-                "point": 4.5,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "North Dakota St Bison",
-                "point": -3.5,
-                "price": 1.88,
-                "book": "BetRivers"
-              },
-              {
-                "name": "UC Davis Aggies",
-                "point": 3.5,
-                "price": 1.93,
-                "book": "BetRivers"
-              },
-              {
-                "name": "North Dakota St Bison",
-                "point": -4,
-                "price": 1.88,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "UC Davis Aggies",
-                "point": 4,
-                "price": 1.97,
-                "book": "Pinnacle"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 141.5,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Under",
-                "point": 141.5,
-                "price": 1.95,
-                "book": "FanDuel"
-              }
-            ]
-          }
-        },
-        {
-          "id": "e429ae49c9b35b02a5e6eeb274b881cc",
-          "league": "NCAAB",
-          "commence": "2026-12-04T01:00:00Z",
-          "home": "Southern Illinois Salukis",
-          "away": "Washington St Cougars",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Southern Illinois Salukis",
-                "point": null,
-                "price": 2,
-                "book": "DraftKings"
-              },
-              {
-                "name": "Washington St Cougars",
-                "point": null,
-                "price": 1.87,
-                "book": "FanDuel"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Southern Illinois Salukis",
-                "point": 1,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Washington St Cougars",
-                "point": -1,
-                "price": 1.95,
-                "book": "BetOnline.ag"
-              },
-              {
-                "name": "Southern Illinois Salukis",
-                "point": 1.5,
-                "price": 1.85,
-                "book": "FanDuel"
-              },
-              {
-                "name": "Washington St Cougars",
-                "point": -1.5,
-                "price": 2.01,
-                "book": "DraftKings"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 150.5,
-                "price": 1.91,
-                "book": "BetOnline.ag"
-              },
-              {
-                "name": "Under",
-                "point": 150.5,
-                "price": 1.95,
-                "book": "FanDuel"
-              },
-              {
-                "name": "Over",
-                "point": 151,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Under",
-                "point": 151,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Over",
-                "point": 149.5,
-                "price": 1.8,
-                "book": "Unibet (NL)"
-              },
-              {
-                "name": "Under",
-                "point": 149.5,
-                "price": 2.02,
-                "book": "Unibet (NL)"
-              }
-            ]
-          }
-        },
-        {
-          "id": "198b524f47711bdbc9d006e0e29e9b32",
-          "league": "NCAAB",
-          "commence": "2026-12-04T01:30:00Z",
-          "home": "Southern Utah Thunderbirds",
-          "away": "Idaho State Bengals",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Idaho State Bengals",
-                "point": null,
-                "price": 2.25,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Southern Utah Thunderbirds",
-                "point": null,
-                "price": 1.7,
-                "book": "BetOnline.ag"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Idaho State Bengals",
-                "point": 3,
-                "price": 1.87,
-                "book": "BetOnline.ag"
-              },
-              {
-                "name": "Southern Utah Thunderbirds",
-                "point": -3,
-                "price": 1.95,
-                "book": "BetOnline.ag"
-              },
-              {
-                "name": "Idaho State Bengals",
-                "point": 2.5,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Southern Utah Thunderbirds",
-                "point": -2.5,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Idaho State Bengals",
-                "point": 1.5,
-                "price": 2.02,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Southern Utah Thunderbirds",
-                "point": -1.5,
-                "price": 1.8,
-                "book": "LiveScore Bet"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 154,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Under",
-                "point": 154,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Over",
-                "point": 153.5,
-                "price": 1.92,
-                "book": "GTbets"
-              },
-              {
-                "name": "Under",
-                "point": 153.5,
-                "price": 1.95,
-                "book": "FanDuel"
-              },
-              {
-                "name": "Over",
-                "point": 155.5,
-                "price": 1.97,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Under",
-                "point": 155.5,
-                "price": 1.84,
-                "book": "LiveScore Bet"
-              }
-            ]
-          }
-        },
-        {
-          "id": "3843d31106f0dc89164b1b0ab271a9ac",
-          "league": "NCAAB",
-          "commence": "2026-12-04T02:00:00Z",
-          "home": "Utah Tech Trailblazers",
-          "away": "Weber State Wildcats",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Utah Tech Trailblazers",
-                "point": null,
-                "price": 1.48,
-                "book": "FanDuel"
-              },
-              {
-                "name": "Weber State Wildcats",
-                "point": null,
-                "price": 2.9,
-                "book": "Bovada"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Utah Tech Trailblazers",
-                "point": -5,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Weber State Wildcats",
-                "point": 5,
-                "price": 1.99,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Utah Tech Trailblazers",
-                "point": -5.5,
-                "price": 2,
-                "book": "888sport"
-              },
-              {
-                "name": "Weber State Wildcats",
-                "point": 5.5,
-                "price": 1.87,
-                "book": "Bovada"
-              },
-              {
-                "name": "Utah Tech Trailblazers",
-                "point": -4.5,
-                "price": 1.85,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Weber State Wildcats",
-                "point": 4.5,
-                "price": 2,
                 "book": "1xBet"
               }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 158,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Under",
-                "point": 158,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Over",
-                "point": 158.5,
-                "price": 1.92,
-                "book": "GTbets"
-              },
-              {
-                "name": "Under",
-                "point": 158.5,
-                "price": 1.93,
-                "book": "DraftKings"
-              },
-              {
-                "name": "Over",
-                "point": 160.5,
-                "price": 2,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Under",
-                "point": 160.5,
-                "price": 1.81,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Over",
-                "point": 159,
-                "price": 1.91,
-                "book": "MyBookie.ag"
-              },
-              {
-                "name": "Under",
-                "point": 159,
-                "price": 1.92,
-                "book": "Pinnacle"
-              }
             ]
           }
         },
         {
-          "id": "4b2b387206dfca90081f3ebd6053ce44",
+          "id": "7761c18707dc6cc4962a54436157af8c",
           "league": "NCAAB",
-          "commence": "2026-12-04T02:30:00Z",
-          "home": "CSU Bakersfield Roadrunners",
-          "away": "UC Santa Barbara Gauchos",
+          "commence": "2026-12-05T17:00:00Z",
+          "home": "Michigan Wolverines",
+          "away": "Louisville Cardinals",
           "markets": {
             "h2h": [
               {
-                "name": "CSU Bakersfield Roadrunners",
-                "point": null,
-                "price": 5.5,
-                "book": "888sport"
-              },
-              {
-                "name": "UC Santa Barbara Gauchos",
-                "point": null,
-                "price": 1.18,
-                "book": "BetOnline.ag"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "CSU Bakersfield Roadrunners",
-                "point": 10,
-                "price": 1.91,
-                "book": "BetAnything"
-              },
-              {
-                "name": "UC Santa Barbara Gauchos",
-                "point": -10,
-                "price": 1.99,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "CSU Bakersfield Roadrunners",
-                "point": 10.5,
-                "price": 1.91,
-                "book": "FanDuel"
-              },
-              {
-                "name": "UC Santa Barbara Gauchos",
-                "point": -10.5,
-                "price": 1.98,
-                "book": "BetMGM"
-              },
-              {
-                "name": "CSU Bakersfield Roadrunners",
-                "point": 9.5,
-                "price": 2,
-                "book": "888sport"
-              },
-              {
-                "name": "UC Santa Barbara Gauchos",
-                "point": -9.5,
-                "price": 1.87,
-                "book": "Bovada"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 148,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Under",
-                "point": 148,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Over",
-                "point": 148.5,
-                "price": 1.93,
-                "book": "DraftKings"
-              },
-              {
-                "name": "Under",
-                "point": 148.5,
-                "price": 1.92,
-                "book": "GTbets"
-              },
-              {
-                "name": "Over",
-                "point": 147.5,
-                "price": 1.88,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Under",
-                "point": 147.5,
-                "price": 1.93,
-                "book": "LiveScore Bet"
-              }
-            ]
-          }
-        },
-        {
-          "id": "23b633245bbe06d66ab847708b80de95",
-          "league": "NCAAB",
-          "commence": "2026-12-04T03:00:00Z",
-          "home": "CSU Fullerton Titans",
-          "away": "Sacramento St Hornets",
-          "markets": {
-            "h2h": [
-              {
-                "name": "CSU Fullerton Titans",
-                "point": null,
-                "price": 1.36,
-                "book": "FanDuel"
-              },
-              {
-                "name": "Sacramento St Hornets",
-                "point": null,
-                "price": 3.4,
-                "book": "BetUS"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "CSU Fullerton Titans",
-                "point": -6.5,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Sacramento St Hornets",
-                "point": 6.5,
-                "price": 1.95,
-                "book": "Pinnacle"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 166,
-                "price": 1.97,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Under",
-                "point": 166,
-                "price": 1.91,
-                "book": "Bovada"
-              },
-              {
-                "name": "Over",
-                "point": 165.5,
-                "price": 1.95,
-                "book": "DraftKings"
-              },
-              {
-                "name": "Under",
-                "point": 165.5,
-                "price": 1.96,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Over",
-                "point": 164.5,
-                "price": 1.79,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Under",
-                "point": 164.5,
-                "price": 2.02,
-                "book": "LiveScore Bet"
-              }
-            ]
-          }
-        },
-        {
-          "id": "f45a80ef26ed18e359c290916be3cdf5",
-          "league": "NCAAB",
-          "commence": "2026-12-04T03:00:00Z",
-          "home": "CSU Northridge Matadors",
-          "away": "Cal Poly Mustangs",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Cal Poly Mustangs",
-                "point": null,
-                "price": 2.8,
-                "book": "BetOnline.ag"
-              },
-              {
-                "name": "CSU Northridge Matadors",
+                "name": "Louisville Cardinals",
                 "point": null,
                 "price": 1.5,
                 "book": "888sport"
+              },
+              {
+                "name": "Michigan Wolverines",
+                "point": null,
+                "price": 2.7,
+                "book": "DraftKings"
               }
             ],
             "spreads": [
               {
-                "name": "Cal Poly Mustangs",
-                "point": 5,
-                "price": 1.94,
-                "book": "LowVig.ag"
+                "name": "Louisville Cardinals",
+                "point": -3.5,
+                "price": 1.87,
+                "book": "Bovada"
               },
               {
-                "name": "CSU Northridge Matadors",
-                "point": -5,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Cal Poly Mustangs",
-                "point": 4.5,
+                "name": "Michigan Wolverines",
+                "point": 3.5,
                 "price": 2,
-                "book": "1xBet"
+                "book": "888sport"
               },
               {
-                "name": "CSU Northridge Matadors",
+                "name": "Louisville Cardinals",
                 "point": -4.5,
-                "price": 1.92,
-                "book": "GTbets"
+                "price": 1.95,
+                "book": "Casumo"
               },
               {
-                "name": "Cal Poly Mustangs",
-                "point": 5.5,
-                "price": 1.77,
+                "name": "Michigan Wolverines",
+                "point": 4.5,
+                "price": 1.94,
+                "book": "FanDuel"
+              }
+            ],
+            "totals": [
+              {
+                "name": "Over",
+                "point": 164.5,
+                "price": 1.91,
+                "book": "FanDuel"
+              },
+              {
+                "name": "Under",
+                "point": 164.5,
+                "price": 1.95,
+                "book": "Bovada"
+              },
+              {
+                "name": "Over",
+                "point": 165.5,
+                "price": 1.95,
+                "book": "LiveScore Bet"
+              },
+              {
+                "name": "Under",
+                "point": 165.5,
+                "price": 1.86,
+                "book": "LiveScore Bet"
+              }
+            ]
+          }
+        },
+        {
+          "id": "388a0a7286cf44bd8130c68303ad9c64",
+          "league": "NCAAB",
+          "commence": "2026-12-05T18:00:00Z",
+          "home": "Creighton Bluejays",
+          "away": "Nebraska Cornhuskers",
+          "markets": {
+            "h2h": [
+              {
+                "name": "Creighton Bluejays",
+                "point": null,
+                "price": 2,
                 "book": "Unibet (NL)"
               },
               {
-                "name": "CSU Northridge Matadors",
-                "point": -5.5,
+                "name": "Nebraska Cornhuskers",
+                "point": null,
+                "price": 1.91,
+                "book": "Bovada"
+              }
+            ],
+            "spreads": [
+              {
+                "name": "Creighton Bluejays",
+                "point": 1.5,
+                "price": 1.87,
+                "book": "Unibet (NL)"
+              },
+              {
+                "name": "Nebraska Cornhuskers",
+                "point": -1.5,
                 "price": 2.06,
-                "book": "Unibet (NL)"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 173.5,
-                "price": 1.95,
-                "book": "Bovada"
+                "book": "DraftKings"
               },
               {
-                "name": "Under",
-                "point": 173.5,
-                "price": 1.93,
-                "book": "LowVig.ag"
+                "name": "Creighton Bluejays",
+                "point": -1.5,
+                "price": 2,
+                "book": "888sport"
               },
               {
-                "name": "Over",
-                "point": 170.5,
+                "name": "Nebraska Cornhuskers",
+                "point": 1.5,
                 "price": 1.73,
-                "book": "Unibet (NL)"
-              },
-              {
-                "name": "Under",
-                "point": 170.5,
-                "price": 2.1,
-                "book": "Unibet (NL)"
-              }
-            ]
-          }
-        },
-        {
-          "id": "e8132cfc495cfcf6534d1d94af28b6b6",
-          "league": "NCAAB",
-          "commence": "2026-12-04T03:00:00Z",
-          "home": "Portland St Vikings",
-          "away": "Eastern Washington Eagles",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Eastern Washington Eagles",
-                "point": null,
-                "price": 3.05,
-                "book": "DraftKings"
-              },
-              {
-                "name": "Portland St Vikings",
-                "point": null,
-                "price": 1.44,
-                "book": "FanDuel"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Eastern Washington Eagles",
-                "point": 5.5,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Portland St Vikings",
-                "point": -5.5,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Eastern Washington Eagles",
-                "point": 6,
-                "price": 1.88,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Portland St Vikings",
-                "point": -6,
-                "price": 1.97,
-                "book": "Pinnacle"
+                "book": "888sport"
               }
             ],
             "totals": [
               {
                 "name": "Over",
-                "point": 153,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Under",
-                "point": 153,
-                "price": 1.93,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Over",
-                "point": 153.5,
-                "price": 1.91,
-                "book": "BetMGM"
-              },
-              {
-                "name": "Under",
-                "point": 153.5,
-                "price": 1.93,
+                "point": 156.5,
+                "price": 1.88,
                 "book": "DraftKings"
               },
               {
-                "name": "Over",
-                "point": 154.5,
-                "price": 1.91,
-                "book": "FanDuel"
-              },
-              {
                 "name": "Under",
-                "point": 154.5,
-                "price": 1.91,
-                "book": "FanDuel"
+                "point": 156.5,
+                "price": 1.95,
+                "book": "LiveScore Bet"
               },
               {
                 "name": "Over",
-                "point": 155.5,
-                "price": 1.94,
-                "book": "Virgin Bet"
+                "point": 157.5,
+                "price": 1.95,
+                "book": "Casumo"
               },
               {
                 "name": "Under",
-                "point": 155.5,
-                "price": 1.87,
-                "book": "BetRivers"
+                "point": 157.5,
+                "price": 1.85,
+                "book": "Casumo"
               }
             ]
           }
         },
         {
-          "id": "f9252b8d5b3b08ec4eb8cebf42bb5bec",
+          "id": "3ee011384dafd8b9b6d86921276dd810",
           "league": "NCAAB",
-          "commence": "2026-12-04T03:00:00Z",
-          "home": "Long Beach St 49ers",
-          "away": "Utah Valley Wolverines",
+          "commence": "2026-12-06T01:00:00Z",
+          "home": "Iowa State Cyclones",
+          "away": "Purdue Boilermakers",
           "markets": {
             "h2h": [
               {
-                "name": "Long Beach St 49ers",
+                "name": "Iowa State Cyclones",
                 "point": null,
-                "price": 3.25,
-                "book": "BetUS"
+                "price": 1.36,
+                "book": "1xBet"
               },
               {
-                "name": "Utah Valley Wolverines",
+                "name": "Purdue Boilermakers",
                 "point": null,
-                "price": 1.41,
-                "book": "FanDuel"
+                "price": 3.65,
+                "book": "Bovada"
               }
             ],
             "spreads": [
               {
-                "name": "Long Beach St 49ers",
-                "point": 6,
-                "price": 1.99,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Utah Valley Wolverines",
-                "point": -6,
-                "price": 1.94,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Long Beach St 49ers",
-                "point": 6.5,
-                "price": 1.88,
-                "book": "GTbets"
-              },
-              {
-                "name": "Utah Valley Wolverines",
+                "name": "Iowa State Cyclones",
                 "point": -6.5,
-                "price": 2,
-                "book": "1xBet"
+                "price": 1.91,
+                "book": "Casumo"
               },
               {
-                "name": "Long Beach St 49ers",
-                "point": 5.5,
-                "price": 2,
-                "book": "888sport"
-              },
-              {
-                "name": "Utah Valley Wolverines",
-                "point": -5.5,
-                "price": 1.8,
-                "book": "Nordic Bet"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 144,
-                "price": 1.88,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Under",
-                "point": 144,
-                "price": 1.97,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Over",
-                "point": 144.5,
-                "price": 1.92,
-                "book": "GTbets"
-              },
-              {
-                "name": "Under",
-                "point": 144.5,
-                "price": 1.95,
-                "book": "Bovada"
-              },
-              {
-                "name": "Over",
-                "point": 145.5,
-                "price": 1.92,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Under",
-                "point": 145.5,
-                "price": 1.89,
-                "book": "LiveScore Bet"
-              },
-              {
-                "name": "Over",
-                "point": 145,
+                "name": "Purdue Boilermakers",
+                "point": 6.5,
                 "price": 1.93,
-                "book": "Pinnacle"
+                "book": "DraftKings"
+              }
+            ],
+            "totals": [
+              {
+                "name": "Over",
+                "point": 141.5,
+                "price": 1.91,
+                "book": "Casumo"
               },
               {
                 "name": "Under",
-                "point": 145,
-                "price": 1.88,
-                "book": "Pinnacle"
+                "point": 141.5,
+                "price": 1.92,
+                "book": "DraftKings"
               }
             ]
           }
         },
         {
-          "id": "39fd59d3f5d176ba1cecb09ce2d5708c",
+          "id": "86f27f64af6e6943d671d312735b90ee",
           "league": "NCAAB",
-          "commence": "2026-12-04T03:00:00Z",
-          "home": "UC Irvine Anteaters",
-          "away": "UC Riverside Highlanders",
+          "commence": "2026-12-06T04:30:00Z",
+          "home": "UCLA Bruins",
+          "away": "Gonzaga Bulldogs",
           "markets": {
             "h2h": [
               {
-                "name": "UC Irvine Anteaters",
+                "name": "Gonzaga Bulldogs",
                 "point": null,
-                "price": 1.17,
-                "book": "Betway"
+                "price": 2.05,
+                "book": "Bovada"
               },
               {
-                "name": "UC Riverside Highlanders",
+                "name": "UCLA Bruins",
                 "point": null,
-                "price": 5.9,
-                "book": "DraftKings"
+                "price": 1.85,
+                "book": "888sport"
               }
             ],
             "spreads": [
               {
-                "name": "UC Irvine Anteaters",
-                "point": -10.5,
-                "price": 1.94,
-                "book": "LowVig.ag"
+                "name": "Gonzaga Bulldogs",
+                "point": 1.5,
+                "price": 1.83,
+                "book": "DraftKings"
               },
               {
-                "name": "UC Riverside Highlanders",
-                "point": 10.5,
+                "name": "UCLA Bruins",
+                "point": -1.5,
                 "price": 2,
                 "book": "888sport"
-              },
-              {
-                "name": "UC Irvine Anteaters",
-                "point": -11.5,
-                "price": 1.98,
-                "book": "Virgin Bet"
-              },
-              {
-                "name": "UC Riverside Highlanders",
-                "point": 11.5,
-                "price": 1.82,
-                "book": "Unibet (SE)"
-              },
-              {
-                "name": "UC Irvine Anteaters",
-                "point": -11,
-                "price": 1.97,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "UC Riverside Highlanders",
-                "point": 11,
-                "price": 1.88,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "UC Irvine Anteaters",
-                "point": -10,
-                "price": 1.87,
-                "book": "Bovada"
-              },
-              {
-                "name": "UC Riverside Highlanders",
-                "point": 10,
-                "price": 1.95,
-                "book": "Bovada"
               }
             ],
             "totals": [
               {
                 "name": "Over",
-                "point": 143.5,
-                "price": 1.84,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Under",
-                "point": 143.5,
-                "price": 2.02,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Over",
-                "point": 144.5,
-                "price": 1.95,
-                "book": "DraftKings"
-              },
-              {
-                "name": "Under",
-                "point": 144.5,
-                "price": 1.91,
-                "book": "FanDuel"
-              },
-              {
-                "name": "Over",
-                "point": 142.5,
-                "price": 1.81,
-                "book": "Virgin Bet"
-              },
-              {
-                "name": "Under",
-                "point": 142.5,
-                "price": 2,
-                "book": "Virgin Bet"
-              },
-              {
-                "name": "Over",
-                "point": 144,
-                "price": 1.91,
-                "book": "Pinnacle"
-              },
-              {
-                "name": "Under",
-                "point": 144,
-                "price": 1.91,
-                "book": "Pinnacle"
-              }
-            ]
-          }
-        },
-        {
-          "id": "8a82a396529aeff45dfd8adb28ef024d",
-          "league": "NCAAB",
-          "commence": "2026-12-04T03:30:00Z",
-          "home": "UC San Diego Tritons",
-          "away": "Cal Baptist Lancers",
-          "markets": {
-            "h2h": [
-              {
-                "name": "Cal Baptist Lancers",
-                "point": null,
-                "price": 7.61,
-                "book": "BetOnline.ag"
-              },
-              {
-                "name": "UC San Diego Tritons",
-                "point": null,
-                "price": 1.11,
-                "book": "GTbets"
-              }
-            ],
-            "spreads": [
-              {
-                "name": "Cal Baptist Lancers",
-                "point": 12.5,
-                "price": 2,
-                "book": "1xBet"
-              },
-              {
-                "name": "UC San Diego Tritons",
-                "point": -12.5,
-                "price": 1.99,
-                "book": "LowVig.ag"
-              }
-            ],
-            "totals": [
-              {
-                "name": "Over",
-                "point": 148,
-                "price": 1.97,
-                "book": "LowVig.ag"
-              },
-              {
-                "name": "Under",
-                "point": 148,
-                "price": 1.91,
-                "book": "Bovada"
-              },
-              {
-                "name": "Over",
-                "point": 147.5,
+                "point": 152.5,
                 "price": 1.92,
-                "book": "GTbets"
+                "book": "LiveScore Bet"
               },
               {
                 "name": "Under",
-                "point": 147.5,
-                "price": 1.97,
-                "book": "Pinnacle"
+                "point": 152.5,
+                "price": 1.92,
+                "book": "DraftKings"
               }
             ]
           }
